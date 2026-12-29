@@ -3,21 +3,6 @@ window.WORKS_DATA["exhibition"] = {
   "ja": {
     "works": [
       {
-        "id": "geiko-course-exhibition-2026",
-        "listDate": "2026.6－",
-        "listTitle": "九州大学芸術工学部コース展示",
-        "listSub": "九州大学大橋キャンパス<br/>多次元デザイン実験棟",
-        "pageTitle": "九州大学芸術工学部コース展示",
-        "date": "2026.6－",
-        "title": "九州大学芸術工学部コース展示",
-        "sub": "九州大学大橋キャンパス 多次元デザイン実験棟2F",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
-                  </div>
-        `
-      },
-      {
         "id": "dissolving-dimensions",
         "listDate": "2025.10.11－11.9",
         "listTitle": "二人展「Dissolving Dimentions」",
@@ -146,21 +131,6 @@ window.WORKS_DATA["exhibition"] = {
   },
   "en": {
     "works": [
-      {
-        "id": "geiko-course-exhibition-2026",
-        "listDate": "2026.6－",
-        "listTitle": "Faculty of Design Course Exhibition",
-        "listSub": "Multi Purpose Building,</br>Kyushu University Ohashi Campus",
-        "pageTitle": "Faculty of Design Course Exhibition",
-        "date": "2026.6－",
-        "title": "Faculty of Design Course Exhibition",
-        "sub": "Multi Purpose Building, Kyushu University Ohashi Campus",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
-                  </div>
-        `
-      },
       {
         "id": "dissolving-dimensions",
         "listDate": "2025.10.11－11.9",
