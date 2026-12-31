@@ -3,11 +3,26 @@ window.WORKS_DATA["performance"] = {
   "ja": {
     "works": [
       {
+        "id": "nothing-happens-0",
+        "listDate": "未定",
+        "listTitle": "映画上映「何も起きない #0」",
+        "listSub": "",
+        "pageTitle": "映画上映「何も起きない #0」",
+        "date": "未定",
+        "title": "映画上映「何も起きない #0」",
+        "sub": null,
+        "bodyHtml": `
+          <div class="cwd-placeholder">
+                    <p>準備中です。</p>
+                  </div>
+        `
+      },
+      {
         "id": "suton2",
         "listDate": "2026.7.8",
         "listTitle": "ライブイベント「すとん 2」出演",
         "listSub": "九州大学大橋キャンパス<br/>フライパン広場",
-        "pageTitle": "ライブイベント「すとん」出演",
+        "pageTitle": "ライブイベント「すとん 2」出演",
         "date": "2026.7.8",
         "title": "ライブイベント「すとん 2」出演",
         "sub": "九州大学大橋キャンパス フライパン広場",
@@ -207,6 +222,21 @@ window.WORKS_DATA["performance"] = {
   },
   "en": {
     "works": [
+      {
+        "id": "nothing-happens-0",
+        "listDate": "TBA",
+        "listTitle": "Film screening \"nothing happens #0\"",
+        "listSub": "",
+        "pageTitle": "Film screening 'nothing happens #0'",
+        "date": "TBA",
+        "title": "Film screening \"nothing happens #0\"",
+        "sub": null,
+        "bodyHtml": `
+          <div class="cwd-placeholder">
+                    <p>Coming soon.</p>
+                  </div>
+        `
+      },
       {
         "id": "suton2",
         "listDate": "2026.7.8",
