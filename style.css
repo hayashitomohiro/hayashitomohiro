@@ -843,7 +843,7 @@ html[lang="en"] .profile-bio p:first-child {
 }
 
 /* ============================================
-   Performance page (performance.html)
+   Event page (event.html)  ※クラス名は pf- のまま
 ============================================ */
 .pf-main {
   width: 100%;
@@ -1260,7 +1260,7 @@ body:has(.hero) .copyright {
 }
 
 /* ============================================
-   Exhibition / Performance detail pages:
+   Exhibition / Event detail pages:
    hide the sidebar entirely on mobile so the
    work description starts right at the top
 ============================================ */
@@ -1315,7 +1315,7 @@ body:has(.hero) .copyright {
 ============================================ */
 
 /* ============================================
-   Intro text on exhibition / performance / music
+   Intro text on exhibition / event / music
 ============================================ */
 .ex-intro,
 .pf-intro,

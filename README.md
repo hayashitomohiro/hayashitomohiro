@@ -8,15 +8,15 @@
 |---|---|---|
 | トップ | `/` | `/en/` |
 | こんにちは・contact・CV | `/hello/` `/contact/` `/cv/` | `/en/hello/` … |
-| 一覧 | `/performance/` など | `/en/performance/` など |
-| 作品の詳細 | `/performance/freq-260530-deer-revenge/` | `/en/performance/freq-260530-deer-revenge/` |
+| 一覧 | `/event/` など | `/en/event/` など |
+| 作品の詳細 | `/event/freq-260530-deer-revenge/` | `/en/event/freq-260530-deer-revenge/` |
 
 詳細ページのURLの最後の部分は、データの `id` がそのまま使われます。
 `id` に使えるのは英数字・`-`・`_` だけです。
 
 ## 作品を追加・編集する
 
-`assets/data/` の `exhibition.js` / `performance.js` / `client-works.js` / `music.js` を編集して、
+`assets/data/` の `exhibition.js` / `event.js` / `client-works.js` / `music.js` を編集して、
 GitHub に push するだけです。数分後にサイトに反映されます。
 
 - `ja` と `en` の `works` 配列に、同じ `id` で1件ずつ追加する

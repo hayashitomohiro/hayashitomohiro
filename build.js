@@ -6,9 +6,9 @@
  *
  *   hello.html                → /hello/
  *   en/hello.html             → /en/hello/
- *   performance.html          → /performance/
- *   作品の詳細ページ（自動生成）→ /performance/freq-260530-deer-revenge/
- *                               /en/performance/freq-260530-deer-revenge/
+ *   event.html                → /event/
+ *   作品の詳細ページ（自動生成）→ /event/freq-260530-deer-revenge/
+ *                               /en/event/freq-260530-deer-revenge/
  *
  * 作品の追加・編集はこれまで通り assets/data/*.js を書き換えるだけでよい。
  * 手元で確認したいとき:  node build.js  →  python3 -m http.server -d _site
@@ -21,14 +21,14 @@ const path = require("path");
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, "_site");
-const CATS = ["exhibition", "performance", "client-works", "music"];
+const CATS = ["exhibition", "event", "client-works", "music"];
 const LIST = {
   "exhibition":   { prefix: "ex", third: "location", field: "listSub" },
-  "performance":  { prefix: "pf", third: "location", field: "listSub" },
+  "event":        { prefix: "pf", third: "location", field: "listSub" },
   "client-works": { prefix: "cw", third: "client",   field: "listSub" },
   "music":        { prefix: "mu", third: "note",     field: "listNote" }
 };
-const BACK_LABEL = { "exhibition": "exhibition", "performance": "performance", "client-works": "client works", "music": "music" };
+const BACK_LABEL = { "exhibition": "exhibition", "event": "event", "client-works": "client works", "music": "music" };
 
 // ---- データ読み込み（ブラウザ用の window.WORKS_DATA をそのまま使う） ----
 global.window = {};
@@ -155,7 +155,7 @@ function detailPage(lang, cat, works, index) {
 <a href="${P}/hello/" class="greeting">${NAV_GREETING[lang]}</a>
 <ul class="nav-list">
 <li><a href="${P}/exhibition/">exhibition</a></li>
-<li><a href="${P}/performance/">performance</a></li>
+<li><a href="${P}/event/">event</a></li>
 <li><a href="${P}/music/">music</a></li>
 <li><a href="${P}/client-works/">client works</a></li>
 <li><a href="${P}/contact/">contact</a></li>
@@ -198,7 +198,21 @@ for (const rel of pages) {
   write(rel, `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=${to}"><link rel="canonical" href="${to}"><title>Redirecting…</title></head><body><a href="${to}">${to}</a></body></html>\n`);
 }
 
-// 4) CSS・画像をコピー
+// 4) performance → event に名前を変えたので、古い /performance/ のURLから自動で移動させる
+const RENAMED = { "performance": "event" };
+for (const [from, to] of Object.entries(RENAMED)) {
+  for (const lang of ["ja", "en"]) {
+    const targets = [[langPrefix(lang) + "/" + from + "/", langPrefix(lang) + "/" + to + "/"]];
+    worksOf(to, lang).forEach((g) => g.forEach((w) => targets.push([workUrl(lang, from, w.id), workUrl(lang, to, w.id)])));
+    targets.push([langPrefix(lang) + "/" + from + ".html", langPrefix(lang) + "/" + to + "/"]);
+    for (const [oldUrl, newUrl] of targets) {
+      const file = oldUrl.endsWith("/") ? oldUrl.slice(1) + "index.html" : oldUrl.slice(1);
+      write(file, `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=${newUrl}"><link rel="canonical" href="${newUrl}"><title>Redirecting…</title></head><body><a href="${newUrl}">${newUrl}</a></body></html>\n`);
+    }
+  }
+}
+
+// 5) CSS・画像をコピー
 fs.copyFileSync(path.join(ROOT, "style.css"), path.join(OUT, "style.css"));
 fs.cpSync(path.join(ROOT, "images"), path.join(OUT, "images"), { recursive: true, filter: (s) => !s.endsWith(".DS_Store") });
 

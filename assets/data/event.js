@@ -1,5 +1,5 @@
 window.WORKS_DATA = window.WORKS_DATA || {};
-window.WORKS_DATA["performance"] = {
+window.WORKS_DATA["event"] = {
   "ja": {
     "works": [
       {
