@@ -418,8 +418,8 @@ window.WORKS_DATA["client-works"] = {
                       <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BLthD0waKH0" title="YouTube video player"></iframe>
                     </div>
                     <p>
-                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">崎村宙央さん</a><br/>
-                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKIさん</a>
+                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKIさん</a><br/>
+                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">崎村宙央さん</a>
                     </p>
                   </div>
         `
@@ -986,8 +986,8 @@ window.WORKS_DATA["client-works"] = {
                       <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BLthD0waKH0" title="YouTube video player"></iframe>
                     </div>
                     <p>
-                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">SAKIMURA Sorao</a><br/>
-                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKI</a>
+                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKI</a><br/>
+                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">SAKIMURA Sorao</a>
                     </p>
                   </div>
         `
