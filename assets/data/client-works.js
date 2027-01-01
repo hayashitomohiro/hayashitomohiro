@@ -69,6 +69,48 @@ window.WORKS_DATA["client-works"] = {
         `
       },
       {
+        "id": "zasshonokuma-nominoichi",
+        "listDate": "2026.11.22",
+        "listTitle": "蚤の市「雑餉隈蚤の市」写真撮影・録音",
+        "listSub": "がっつり書店",
+        "pageTitle": "蚤の市「雑餉隈蚤の市」写真撮影・録音",
+        "date": "2026.11.22",
+        "title": "蚤の市「雑餉隈蚤の市」写真撮影・録音",
+        "sub": "がっつり書店",
+        "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="がっつり書店の出店の様子 1" src="images/zassho-01.jpg"/>
+                    <img alt="がっつり書店の出店の様子 2" src="images/zassho-02.jpg"/>
+                    <img alt="がっつり書店の出店の様子 3" src="images/zassho-03.jpg"/>
+                    <img alt="がっつり書店の出店の様子 4" src="images/zassho-04.jpg"/>
+                    <img alt="がっつり書店の出店の様子 5" src="images/zassho-05.jpg"/>
+                    <img alt="がっつり書店の出店の様子 6" src="images/zassho-06.jpg"/>
+                    <img alt="がっつり書店の出店の様子 7" src="images/zassho-07.jpg"/>
+                    <img alt="がっつり書店の出店の様子 8" src="images/zassho-08.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
+                        <p>Recording／林朋紘</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      福岡県福岡市の銀天町商店街で開催された「雑餉隈蚤の市」に出店された，がっつり書店さんの写真撮影と録音を担当しました。がっつり書店さんの撮影は今回で３回目となりますが，いつもの古本市とは打って変わって，家具や食べ物，DIYグッズなど，本以外のさまざまな商品が並び，お客さんのテイストもいつもと少し違うのが印象的でした。また，今回はがっつり書店さんの要望で，蚤の市のフィールド・レコーディングも行いました。
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        がっつり書店さん
+                      </a><br/>
+                      <a href="https://www.instagram.com/zasshonokuma.nominoichi/" rel="noopener noreferrer" target="_blank">
+                        雑餉隈蚤の市
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        松田百叶さん
+                      </a>
+                    </p>
+                  </div>
+        `
+      },
+      {
         "id": "uchunokisetsu",
         "listDate": "2026.7.13",
         "listTitle": "カバー動画「宇宙の季節／Lanndo feat.Eve,suis」ミュージックビデオ",
@@ -692,6 +734,48 @@ window.WORKS_DATA["client-works"] = {
                     <p>
                       <a href="https://www.tetsuyamiyaguchi.com/#/" rel="noopener noreferrer" target="_blank">
                         MIYAGUCHI Tetsuya
+                      </a>
+                    </p>
+                  </div>
+        `
+      },
+      {
+        "id": "zasshonokuma-nominoichi",
+        "listDate": "2026.11.22",
+        "listTitle": "Photography and recording for the flea market <cite>Zasshonokuma Flea Market</cite>",
+        "listSub": "Gattsuri Books",
+        "pageTitle": "Photography and recording for the flea market 'Zasshonokuma Flea Market'",
+        "date": "2026.11.22",
+        "title": "Photography and recording for the flea market \"Zasshonokuma Flea Market\"",
+        "sub": "Gattsuri Books",
+        "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="Gattsuri Books at the flea market 1" src="images/zassho-01.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 2" src="images/zassho-02.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 3" src="images/zassho-03.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 4" src="images/zassho-04.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 5" src="images/zassho-05.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 6" src="images/zassho-06.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 7" src="images/zassho-07.jpg"/>
+                    <img alt="Gattsuri Books at the flea market 8" src="images/zassho-08.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
+                        <p>Recording: HAYASHI Tomohiro</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I handled photography and recording for Gattsuri Books, which had a stall at <cite>Zasshonokuma Flea Market</cite>, held at the Gintencho shopping street in Fukuoka City. This was my third time photographing for Gattsuri Books, but unlike the usual used book fairs, the market was lined with all kinds of goods besides books, such as furniture, food, and DIY items, and I found it interesting that the visitors had a slightly different taste from usual. This time, at Gattsuri Books' request, I also made field recordings of the flea market.
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        Gattsuri Books
+                      </a><br/>
+                      <a href="https://www.instagram.com/zasshonokuma.nominoichi/" rel="noopener noreferrer" target="_blank">
+                        Zasshonokuma Flea Market
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        MATSUDA Momoka
                       </a>
                     </p>
                   </div>
