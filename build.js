@@ -18,6 +18,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, "_site");
@@ -51,7 +52,22 @@ function cleanUrl(url, fromFile) {
   if (/(^|\/)index\.html$/.test(p)) p = "/" + p.replace(/index\.html$/, "");
   else if (/\.html$/.test(p)) p = "/" + p.replace(/\.html$/, "") + "/";
   else p = "/" + p;
-  return p + m[2];
+  return withVersion(p) + m[2];
+}
+
+// 画像やCSSのURLの後ろに「?v=中身から作った短い番号」を付ける。
+// 同じファイル名のまま画像を差し替えても、中身が変われば番号が変わるので、
+// ブラウザや GitHub に残った古い画像ではなく、新しい画像が表示される。
+const versionCache = {};
+function withVersion(p) {
+  if (!/^\/(images\/|style\.css$)/.test(p)) return p;
+  if (!(p in versionCache)) {
+    const file = path.join(ROOT, decodeURIComponent(p));
+    versionCache[p] = fs.existsSync(file)
+      ? "?v=" + crypto.createHash("md5").update(fs.readFileSync(file)).digest("hex").slice(0, 8)
+      : "";
+  }
+  return p + versionCache[p];
 }
 function rewriteLinks(html, fromFile) {
   return html
@@ -140,11 +156,11 @@ function detailPage(lang, cat, works, index) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${title}｜HAYASHI Tomohiro</title>
 <meta name="description" content="${desc}">
-<link rel="icon" type="image/jpeg" href="/images/profile.jpg">
+<link rel="icon" type="image/jpeg" href="${withVersion("/images/profile.jpg")}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="${withVersion("/style.css")}">
 </head>
 <body>
 <div class="lang-switch">${langSwitch}</div>
