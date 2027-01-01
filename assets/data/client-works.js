@@ -3,6 +3,38 @@ window.WORKS_DATA["client-works"] = {
   "ja": {
     "works": [
       {
+        "id": "ozm-sis-vol4-archive",
+        "listDate": "2026.12.14",
+        "listTitle": "ライブイベント「ozm_sis vol.4」写真撮影",
+        "listSub": "ozm_sis",
+        "pageTitle": "ライブイベント「ozm_sis vol.4」写真撮影",
+        "date": "2026.12.14",
+        "title": "ライブイベント「ozm_sis vol.4」写真撮影",
+        "sub": "ozm_sis",
+        "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="「ozm_sis vol.4」のフライヤー" class="is-portrait" src="images/ozm4_flyer.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographers／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第４回「ozm_sis vol.4」で，写真撮影を担当しました。今回はアーカイブ班長として，カメラマンのオペレーションやフォトアーカイブの広報も務めました。アーカイブは各種SNSでご覧いただけます。
+                    </p>
+                    <p>
+                      ozm_sis<br/>
+                      <a href="https://x.com/ozm_sis" rel="noopener noreferrer" target="_blank">X</a><br/>
+                      <a href="https://www.instagram.com/ozm_sis/" rel="noopener noreferrer" target="_blank">Instagram</a>
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶さん</a><br/>
+                      <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwakaさん</a>
+                    </p>
+                  </div>
+        `
+      },
+      {
         "id": "uchunokisetsu",
         "listDate": "2026.7.13",
         "listTitle": "カバー動画「宇宙の季節／Lanndo feat.Eve,suis」ミュージックビデオ",
@@ -298,8 +330,27 @@ window.WORKS_DATA["client-works"] = {
         "title": "ライブイベント「ozm_sis vol.3」写真撮影",
         "sub": "ozm_sis",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="「ozm_sis vol.3」のフライヤー" class="is-portrait" src="images/ozm3_flyer.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing／<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Photographers／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第３回「ozm_sis vol.3」で，写真撮影を担当しました。アーカイブは各種SNSやウェブサイトでご覧いただけます。
+                    </p>
+                    <p>
+                      ozm_sis<br/>
+                      <a href="https://ozmsis.org/#vol3" rel="noopener noreferrer" target="_blank">website</a><br/>
+                      <a href="https://x.com/ozm_sis" rel="noopener noreferrer" target="_blank">X</a><br/>
+                      <a href="https://www.instagram.com/ozm_sis/" rel="noopener noreferrer" target="_blank">Instagram</a>
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶さん</a><br/>
+                      <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwakaさん</a>
+                    </p>
                   </div>
         `
       },
@@ -480,6 +531,38 @@ window.WORKS_DATA["client-works"] = {
   },
   "en": {
     "works": [
+      {
+        "id": "ozm-sis-vol4-archive",
+        "listDate": "2026.12.14",
+        "listTitle": "Photography for live event \"ozm_sis vol.4\"",
+        "listSub": "ozm_sis",
+        "pageTitle": "Photography for live event 'ozm_sis vol.4'",
+        "date": "2026.12.14",
+        "title": "Photography for live event \"ozm_sis vol.4\"",
+        "sub": "ozm_sis",
+        "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="Flyer for ozm_sis vol.4" class="is-portrait" src="images/ozm4_flyer.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographers: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I worked as a photographer for <cite>ozm_sis vol.4</cite>, the fourth edition of ozm_sis, an audio-visual event and community centered on students of the School of Design, Kyushu University. This time, as head of the archive team, I also coordinated the photographers and handled publicity for the photo archive. The archive can be viewed on its social media.
+                    </p>
+                    <p>
+                      ozm_sis<br/>
+                      <a href="https://x.com/ozm_sis" rel="noopener noreferrer" target="_blank">X</a><br/>
+                      <a href="https://www.instagram.com/ozm_sis/" rel="noopener noreferrer" target="_blank">Instagram</a>
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a><br/>
+                      <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a>
+                    </p>
+                  </div>
+        `
+      },
       {
         "id": "uchunokisetsu",
         "listDate": "2026.7.13",
@@ -775,8 +858,27 @@ window.WORKS_DATA["client-works"] = {
         "title": "Photography for live event \"ozm_sis vol.3\"",
         "sub": "ozm_sis",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Flyer for ozm_sis vol.3" class="is-portrait" src="images/ozm3_flyer.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing: <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Photographers: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I worked as a photographer for <cite>ozm_sis vol.3</cite>, the third edition of ozm_sis, an audio-visual event and community centered on students of the School of Design, Kyushu University. The archive can be viewed on its social media and website.
+                    </p>
+                    <p>
+                      ozm_sis<br/>
+                      <a href="https://ozmsis.org/#vol3" rel="noopener noreferrer" target="_blank">website</a><br/>
+                      <a href="https://x.com/ozm_sis" rel="noopener noreferrer" target="_blank">X</a><br/>
+                      <a href="https://www.instagram.com/ozm_sis/" rel="noopener noreferrer" target="_blank">Instagram</a>
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a><br/>
+                      <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a>
+                    </p>
                   </div>
         `
       },
