@@ -146,7 +146,7 @@ window.WORKS_DATA["event"] = {
                     <img alt="Flow+er のフライヤー" class="is-portrait" src="images/flow%2Ber.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Organizing／<a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">島瑠翔</a></p>
+                        <p>Organizing／<a href="https://www.instagram.com/shima.ryuto/" rel="noopener noreferrer" target="_blank">島瑠翔</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -157,7 +157,7 @@ window.WORKS_DATA["event"] = {
                         Fukuoka Flower Show
                       </a>
                       <br/>
-                      <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">
+                      <a href="https://www.instagram.com/shima.ryuto/" rel="noopener noreferrer" target="_blank">
                         島瑠翔さん
                       </a>
                       <br/>
@@ -210,7 +210,7 @@ window.WORKS_DATA["event"] = {
                     <img alt="パフォーマンスの様子" class="is-wide" src="images/dissolving_dimensions_live.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Diffractive relationship／<a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Diffractive Relationship（inst. ver.）／<a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
                         <p>Guitar, Vocal／林朋紘</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
@@ -461,7 +461,7 @@ window.WORKS_DATA["event"] = {
                     <img alt="Flow+er flyer" class="is-portrait" src="images/flow%2Ber.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Organizing: <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">SHIMA Ryuto</a></p>
+                        <p>Organizing: <a href="https://www.instagram.com/shima.ryuto/" rel="noopener noreferrer" target="_blank">SHIMA Ryuto</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -472,7 +472,7 @@ window.WORKS_DATA["event"] = {
                         Fukuoka Flower Show
                       </a>
                       <br/>
-                      <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">
+                      <a href="https://www.instagram.com/shima.ryuto/" rel="noopener noreferrer" target="_blank">
                         SHIMA Ryuto
                       </a>
                       <br/>
@@ -525,7 +525,7 @@ window.WORKS_DATA["event"] = {
                     <img alt="View of the performance" class="is-wide" src="images/dissolving_dimensions_live.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Diffractive relationship: <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Diffractive Relationship (inst. ver.): <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
                         <p>Guitar, Vocal: HAYASHI Tomohiro</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
@@ -533,7 +533,7 @@ window.WORKS_DATA["event"] = {
                       At the reception event for the two-person exhibition <cite>Dissolving Dimensions</cite> (維度消融), curated by HUANG Dexin, I gave a collaborative performance with YAMAMOTO Tao.
                     </p>
                     <p>
-                      Yamamoto performed on their own work <cite>Diffractive relationship</cite> (2025), using it as an instrument, while I improvised with guitar and voice alongside it. The performance began as a solo by Yamamoto; I gradually joined in, and after building to a climax, it passed into a solo of my own. Through this flow, we sought to merge our two practices within a single performance.
+                      Yamamoto performed on their own work <cite>Diffractive Relationship</cite> (2025), using it as an instrument, while I improvised with guitar and voice alongside it. The performance began as a solo by Yamamoto; I gradually joined in, and after building to a climax, it passed into a solo of my own. Through this flow, we sought to merge our two practices within a single performance.
                     </p>
                     <p>
                       <a href="https://artistcafe.jp/event/1994/" rel="noopener noreferrer" target="_blank">
