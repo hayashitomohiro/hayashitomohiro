@@ -232,12 +232,14 @@ for (const [from, to] of Object.entries(RENAMED)) {
 //    古いURLから新しいURLへ自動で移動する
 const RENAMED_IDS = {
   "music/kafune": "cafune",
-  "event/nothing-happens-0": "freq-261221"
+  "event/nothing-happens-0": "freq-261221",
+  "client-works/manazashi": "music/manazashi"   // 別のカテゴリに移したときは「カテゴリ/id」で書く
 };
 for (const [key, to] of Object.entries(RENAMED_IDS)) {
   const [cat, from] = key.split("/");
+  const [toCat, toId] = to.includes("/") ? to.split("/") : [cat, to];
   for (const lang of ["ja", "en"]) {
-    const newUrl = workUrl(lang, cat, to);
+    const newUrl = workUrl(lang, toCat, toId);
     write(workUrl(lang, cat, from).slice(1) + "index.html", `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=${newUrl}"><link rel="canonical" href="${newUrl}"><title>Redirecting…</title></head><body><a href="${newUrl}">${newUrl}</a></body></html>\n`);
   }
 }

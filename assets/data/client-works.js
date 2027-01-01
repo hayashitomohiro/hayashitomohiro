@@ -370,7 +370,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
-                        <p>Graphic Designer／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
+                        <p>Designer／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -459,21 +459,6 @@ window.WORKS_DATA["client-works"] = {
                         モトムラタツヒコさん
                       </a>
                     </p>
-                  </div>
-        `
-      },
-      {
-        "id": "manazashi",
-        "listDate": "2026.8.20",
-        "listTitle": "まなざし",
-        "listSub": "松田百叶",
-        "pageTitle": "まなざし",
-        "date": "2026.8.20",
-        "title": "まなざし",
-        "sub": "松田百叶",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
                   </div>
         `
       },
@@ -938,7 +923,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
-                        <p>Graphic Designer: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
+                        <p>Designer: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -989,21 +974,6 @@ window.WORKS_DATA["client-works"] = {
                       <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKI</a><br/>
                       <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">SAKIMURA Sorao</a>
                     </p>
-                  </div>
-        `
-      },
-      {
-        "id": "manazashi",
-        "listDate": "2026.8.20",
-        "listTitle": "Look at",
-        "listSub": "MATSUDA Momoka",
-        "pageTitle": "Look at",
-        "date": "2026.8.20",
-        "title": "Look at",
-        "sub": "Matsuda Momoka",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
                   </div>
         `
       },

@@ -37,6 +37,46 @@ window.WORKS_DATA['music'] = {
                       </div>
             `,
             "listNote": ""
+          },
+          {
+            "id": "manazashi",
+            "listDate": "2025.8.20",
+            "listTitle": "まなざし／松田百叶",
+            "listNote": "楽曲提供",
+            "pageTitle": "まなざし／松田百叶",
+            "date": "2025.8.20",
+            "title": "まなざし／松田百叶",
+            "sub": null,
+            "bodyHtml": `
+              <div class="cwd-video-wrap">
+                <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/wT9KXGC8AVc" title="YouTube video player"></iframe>
+              </div>
+              <div class="cwd-credits">
+                <p>Video／<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，林朋紘</p>
+                <p>Music／林朋紘</p>
+              </div>
+              <div class="cwd-description cwd-description--justify">
+                <p>
+                  松田百叶さんの映像作品《まなざし》の音楽と，松田さんが映る場面の撮影を担当しました。本作はCENRETA ART AWARD 2025のファイナリストに選出され，2025年9月25日から10月12日にタイ・バンコクのセントラルチッドロム，2026年5月13日から19日に愛知県の松坂屋名古屋店で展示されました。
+                </p>
+                <p>
+                  以下，本作のステートメントです。
+                </p>
+                <p>
+                  本作品のテーマは「他者が見ている世界を思うこと」である。私たちは誰かと同じ方向を見ていても、その人が本当に見てきたもの、見ているものを知ることはできない。しかし、彼らは受け取った光を纏いながら存在している。それぞれの人が、異なる経験や記憶を背景として世界を見ており、その差異は共有不可能である。その姿に目を向けることで、私たちの世界は多様な光に満たされていることを感じ取ることができる。他者の視線を思う営みは、鑑賞者自身の視線へと循環し、世界を再び見直す契機となる。
+                </p>
+                <p>
+                  本作では、他者が見ている世界を直接知ることはできないが、その姿が纏う光を通じて、彼らが生きる世界の断片を感じ取る体験を表現した。
+                </p>
+                <p>
+                  忘れてしまっても、見てきたもので人は形作られる。同じ景色を見ても、全てを他者と共有できるわけではない。彼らが見る世界を思って背中を眺め始めた。
+                </p>
+                <p>
+                  <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶さん</a><br/>
+                  <a href="https://cenreta.com/" rel="noopener noreferrer" target="_blank">CENRETA ART AWARD 2025</a>
+                </p>
+              </div>
+            `
           }
         ]
       },
@@ -956,6 +996,46 @@ window.WORKS_DATA['music'] = {
                 <p>I smashed the glass window!<br/>The scattered shards were beautiful</p>
                 <p>We were searching for fragments of a rainbow, weren't we<br/>This is as far as we go, isn't it<br/>Well then, see you</p>
                 <p>If we meet again<br/>let's make a pinky promise<br/>this is goodbye<br/>don't look back</p>
+              </div>
+            `
+          },
+          {
+            "id": "manazashi",
+            "listDate": "2025.8.20",
+            "listTitle": "Look at／MATSUDA Momoka",
+            "listNote": "client work",
+            "pageTitle": "Look at／MATSUDA Momoka",
+            "date": "2025.8.20",
+            "title": "Look at／MATSUDA Momoka",
+            "sub": null,
+            "bodyHtml": `
+              <div class="cwd-video-wrap">
+                <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/wT9KXGC8AVc" title="YouTube video player"></iframe>
+              </div>
+              <div class="cwd-credits">
+                <p>Video: <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, HAYASHI Tomohiro</p>
+                <p>Music: HAYASHI Tomohiro</p>
+              </div>
+              <div class="cwd-description cwd-description--justify">
+                <p>
+                  I created the music for MATSUDA Momoka’s video work <cite>Look at</cite>, and also filmed the scenes in which Matsuda appears. The work was selected as a finalist for the CENRETA ART AWARD 2025 and was exhibited at Central Chidlom in Bangkok, Thailand, from September 25 to October 12, 2025, and at Matsuzakaya Nagoya in Aichi, Japan, from May 13 to 19, 2026.
+                </p>
+                <p>
+                  Below is the statement for the work.
+                </p>
+                <p>
+                  The theme of this work is “thinking of the world that others see.” Even when we look in the same direction as someone else, we cannot know what that person has truly seen, or what they are seeing now. And yet, they exist clothed in the light they have received. Each person sees the world against a background of different experiences and memories, and that difference cannot be shared. By turning our eyes toward them, we can sense that our world is filled with many kinds of light. The act of thinking of another’s gaze circles back to the viewer’s own gaze, becoming an opportunity to look at the world anew.
+                </p>
+                <p>
+                  In this work, although we cannot directly know the world that others see, I expressed the experience of sensing fragments of the world they live in through the light that their figures carry.
+                </p>
+                <p>
+                  Even if we forget, people are shaped by what they have seen. Even when we look at the same scenery, we cannot share everything with others. Thinking of the world they see, I began to gaze at their backs.
+                </p>
+                <p>
+                  <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a><br/>
+                  <a href="https://cenreta.com/" rel="noopener noreferrer" target="_blank">CENRETA ART AWARD 2025</a>
+                </p>
               </div>
             `
           }
