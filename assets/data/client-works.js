@@ -267,8 +267,21 @@ window.WORKS_DATA["client-works"] = {
         "title": "ミュージカル「裂田溝～千年のときを超えて～」楽曲提供",
         "sub": "e－スタ演劇プロジェクト",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      福岡県那珂川市・ミリカローデン那珂川のグランドオープン記念事業として上演された，古代に造られた用水路「裂田溝」を題材とするミュージカル「裂田溝～千年のときを超えて～」の楽曲制作を担当しました。
+                    </p>
+                    <p>
+                      私が提供したのは伴奏音源と楽譜のみでしたが，当日，市民の皆さんの歌声が重なった音楽を実際に聴いたときには，深く心を動かされました。自分の手を離れた音楽が，皆さんの歌声によって受け継がれ，再び自分のもとへ戻ってくる。そんな貴重な経験をくださったe－スタ演劇プロジェクトの皆様に，心より感謝いたします。
+                    </p>
+                    <p>
+                      <a href="https://www.mirika.or.jp/event/2025/08/e15.php" rel="noopener noreferrer" target="_blank">
+                        『裂田溝～千年のときを超えて～』公式ページ
+                      </a><br/>
+                      <a href="https://www.nishinomiyako.com/heritage/sakutanounade/" rel="noopener noreferrer" target="_blank">
+                        裂田溝について
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -728,8 +741,21 @@ window.WORKS_DATA["client-works"] = {
         "title": "Music for the musical \"Sakuta-no-Unade: Beyond a Thousand Years\"",
         "sub": "e-Studio Theater Project",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I composed the music for the musical <cite>Sakuta-no-Unade: Beyond a Thousand Years</cite>, staged as part of the grand opening celebrations of Mirika Roden Nakagawa in Nakagawa City, Fukuoka Prefecture. The musical takes as its subject Sakuta-no-Unade, an irrigation canal built in ancient times.
+                    </p>
+                    <p>
+                      All I provided were the backing tracks and the sheet music, so when I heard the music on the day, now carrying the singing voices of the local residents who performed, I was deeply moved. Music that had left my hands was taken up by their voices and came back to me once again. I am sincerely grateful to everyone at the e-Studio Theater Project for giving me such a precious experience.
+                    </p>
+                    <p>
+                      <a href="https://www.mirika.or.jp/event/2025/08/e15.php" rel="noopener noreferrer" target="_blank">
+                        Official page for <cite>Sakuta-no-Unade: Beyond a Thousand Years</cite> (Japanese)
+                      </a><br/>
+                      <a href="https://www.nishinomiyako.com/heritage/sakutanounade/" rel="noopener noreferrer" target="_blank">
+                        About Sakuta-no-Unade (Japanese)
+                      </a>
+                    </p>
                   </div>
         `
       },
