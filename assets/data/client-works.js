@@ -188,14 +188,6 @@ window.WORKS_DATA["client-works"] = {
           <div class="cwd-gallery">
                     <img alt="「あとがき」のフライヤー" class="is-portrait" src="images/atogaki-fryer.jpg"/>
                   </div>
-          <div class="cwd-gallery">
-                    <img alt="展示の様子 1" src="images/atogaki-01.jpg"/>
-                    <img alt="展示の様子 2" src="images/atogaki-02.jpg"/>
-                    <img alt="展示の様子 3" src="images/atogaki-03.jpg"/>
-                    <img alt="展示の様子 4" src="images/atogaki-04.jpg"/>
-                    <img alt="展示の様子 5" src="images/atogaki-05.jpg"/>
-                    <img alt="展示の様子 6" src="images/atogaki-06.jpg"/>
-                  </div>
           <div class="cwd-credits">
                         <p>Photographs, Words／<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
                         <p>Direction／林朋紘</p>
@@ -206,17 +198,21 @@ window.WORKS_DATA["client-works"] = {
                       私が所属する３人組〈茶飯事〉の企画として開催された，松田百叶さんの個展「あとがき」のディレクションを担当しました。本展は，松田さんがこれまで撮り溜めてきた写真を，言葉とともに展示するものです。私は主に，コンセプトの構想やスケジューリング，空間設計など，制作全体の進行を担いました。
                     </p>
                     <div class="cwd-gallery">
+                      <img alt="展示の様子 1" src="images/atogaki-01.jpg"/>
+                      <img alt="展示の様子 2" src="images/atogaki-02.jpg"/>
+                      <img alt="展示の様子 3" src="images/atogaki-03.jpg"/>
+                      <img alt="展示の様子 4" src="images/atogaki-04.jpg"/>
+                      <img alt="展示の様子 5" src="images/atogaki-05.jpg"/>
+                      <img alt="展示の様子 6" src="images/atogaki-06.jpg"/>
+                    </div>
+                    <p>
+                      ホワイトキューブの壁面には34枚の写真を配置し，中央の机には写真と言葉を収めた本を２部用意しました。写真のプリントや本は，紙の選定からデザイン，色校正，製本，そして会場の設営まで，すべて自分たちの手で行いました。
+                    </p>
+                    <div class="cwd-gallery">
                       <img alt="展示の様子 7" src="images/atogaki-07.jpg"/>
                       <img alt="展示の様子 8" src="images/atogaki-08.jpg"/>
                       <img alt="展示の様子 9" src="images/atogaki-09.jpg"/>
                       <img alt="展示の様子 10" src="images/atogaki-10.jpg"/>
-                    </div>
-                    <p>
-                      ホワイトキューブの壁面には34枚の写真を配置し，中央の机には写真と言葉を収めた本を２部用意しました。日常の何気ない瞬間を写した写真に，まず壁面で写真単体として出会い，次に本の中で言葉に補われた状態で出会い直す。そのギャップを通して，写真を単なる事実の記録としてではなく，鑑賞者一人ひとりが自身の過去と出会い直すきっかけとして体験できるよう設計しました。写真のプリントや本は，紙の選定からデザイン，色校正，製本，そして会場の設営まで，すべて自分たちの手で行いました。
-                    </p>
-                    <div class="cwd-gallery">
-                      <img alt="展示の様子 11" src="images/atogaki-11.jpg"/>
-                      <img alt="展示の様子 12" src="images/atogaki-12.jpg"/>
                     </div>
                     <p>
                       林朋紘，松田百叶，山﨑涼光による〈茶飯事〉は，写真や音楽，グラフィックデザインなど，それぞれのバックグラウンドを活かして企画や展示に取り組む３人組です。自分たちの興味・関心に従い，変幻自在に活動することを大切にしています。
@@ -650,14 +646,6 @@ window.WORKS_DATA["client-works"] = {
           <div class="cwd-gallery">
                     <img alt="Flyer for Afterwords" class="is-portrait" src="images/atogaki-fryer.jpg"/>
                   </div>
-          <div class="cwd-gallery">
-                    <img alt="View of the exhibition 1" src="images/atogaki-01.jpg"/>
-                    <img alt="View of the exhibition 2" src="images/atogaki-02.jpg"/>
-                    <img alt="View of the exhibition 3" src="images/atogaki-03.jpg"/>
-                    <img alt="View of the exhibition 4" src="images/atogaki-04.jpg"/>
-                    <img alt="View of the exhibition 5" src="images/atogaki-05.jpg"/>
-                    <img alt="View of the exhibition 6" src="images/atogaki-06.jpg"/>
-                  </div>
           <div class="cwd-credits">
                         <p>Photographs, Words: <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
                         <p>Direction: HAYASHI Tomohiro</p>
@@ -668,17 +656,21 @@ window.WORKS_DATA["client-works"] = {
                       I directed <cite>Afterwords</cite>, a solo exhibition by MATSUDA Momoka organized by Sahanji, a three-person collective I belong to. The exhibition presents photographs Matsuda has taken over the years, shown together with words. I was mainly responsible for overseeing the production as a whole, including developing the concept, scheduling, and designing the space.
                     </p>
                     <div class="cwd-gallery">
+                      <img alt="View of the exhibition 1" src="images/atogaki-01.jpg"/>
+                      <img alt="View of the exhibition 2" src="images/atogaki-02.jpg"/>
+                      <img alt="View of the exhibition 3" src="images/atogaki-03.jpg"/>
+                      <img alt="View of the exhibition 4" src="images/atogaki-04.jpg"/>
+                      <img alt="View of the exhibition 5" src="images/atogaki-05.jpg"/>
+                      <img alt="View of the exhibition 6" src="images/atogaki-06.jpg"/>
+                    </div>
+                    <p>
+                      On the walls of the white cube, we arranged 34 photographs, and on a table in the center we placed two copies of a book containing the photographs alongside words. We handled everything ourselves, from selecting the paper to design, color proofing, and bookbinding for the prints and the book, as well as installing the exhibition.
+                    </p>
+                    <div class="cwd-gallery">
                       <img alt="View of the exhibition 7" src="images/atogaki-07.jpg"/>
                       <img alt="View of the exhibition 8" src="images/atogaki-08.jpg"/>
                       <img alt="View of the exhibition 9" src="images/atogaki-09.jpg"/>
                       <img alt="View of the exhibition 10" src="images/atogaki-10.jpg"/>
-                    </div>
-                    <p>
-                      On the walls of the white cube, we arranged 34 photographs, and on a table in the center we placed two copies of a book containing the photographs alongside words. Visitors first encounter Matsuda's photographs of unremarkable everyday moments on their own on the walls, and then meet them again in the book, now supplemented by words. Through this gap, we aimed to design an experience in which the photographs are not merely records of fact, but an occasion for each viewer to re-encounter their own past. We handled everything ourselves, from selecting the paper to design, color proofing, and bookbinding for the prints and the book, as well as installing the exhibition.
-                    </p>
-                    <div class="cwd-gallery">
-                      <img alt="View of the exhibition 11" src="images/atogaki-11.jpg"/>
-                      <img alt="View of the exhibition 12" src="images/atogaki-12.jpg"/>
                     </div>
                     <p>
                       Sahanji, formed by HAYASHI Tomohiro, MATSUDA Momoka, and YAMASAKI Suzumitsu, is a three-person collective that works on projects and exhibitions, drawing on each member's background in photography, music, graphic design, and more. We value working freely and flexibly, following our own interests.
