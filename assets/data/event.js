@@ -31,8 +31,8 @@ window.WORKS_DATA["event"] = {
                         <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Gk1UpBmCLps" title="YouTube video player"></iframe>
                       </div>
           <div class="cwd-credits">
-                        <p>企画・出演／<a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">上手勇輝</a>，林朋紘，<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
-                        <p>録音・録画・編集／林朋紘</p>
+                        <p>Organizing, Performance／<a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">上手勇輝</a>，林朋紘，<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Recording, Filming, Editing／林朋紘</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -63,8 +63,34 @@ window.WORKS_DATA["event"] = {
         "title": "ライブイベント「すとん」出演",
         "sub": "九州大学大橋キャンパス フライパン広場",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="龍笛を演奏する様子" src="images/suton.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing, Performance／<a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">上手勇輝</a>，林朋紘，<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Music stand／上手勇輝</p>
+                        <p>Photographer／<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      ライブイベント「すとん」は，上手勇輝，林朋紘，山元汰央によって企画・運営されるライブイベントです。各メンバーがそれぞれの研究や関心に基づく実践を継続的に発表し，パフォーマンスを通して自身の表現や思考を探究することを目的としています。
+                    </p>
+                    <p>
+                      第１回で私は，大学１年生のときに部活動で取り組んでいた龍笛を演奏しました。部活動以外で龍笛を人前で演奏するのは初めてで，建物に囲まれ独特の反響をもつ広い空間でどのような響きになるのか，という好奇心から挑戦しました。曲目は平調《陪臚》です。ちょうどよい譜面台がなかったため，上手くんに譜面台の役をお願いしたのですが，腕を酷使させてしまったようで，反省しています。上手くんありがとう。
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
+                        上手勇輝さん
+                      </a>
+                      <br/>
+                      <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">
+                        山元汰央さん
+                      </a>
+                      <br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        松田百叶さん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -304,8 +330,34 @@ window.WORKS_DATA["event"] = {
         "title": "Live event \"Suton\" (performer)",
         "sub": "Frying Pan Plaza, Kyushu University Ohashi Campus",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Playing the ryuteki" src="images/suton.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing, Performance: <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">KAMITE Yuki</a>, HAYASHI Tomohiro, <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Music stand: KAMITE Yuki</p>
+                        <p>Photographer: <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      <cite>Suton</cite> is a live event planned and run by KAMITE Yuki, HAYASHI Tomohiro, and YAMAMOTO Tao. Each member regularly presents practices grounded in their own research and interests, with the aim of exploring their own expression and thinking through performance.
+                    </p>
+                    <p>
+                      For the first edition, I played the ryuteki, a transverse flute used in gagaku (Japanese court music), which I had practiced in a university club during my first year. It was my first time playing the ryuteki in public outside the club, and I took it on out of curiosity about how it would sound in a wide open space surrounded by buildings, with its own distinctive reverberation. The piece was <cite>Bairo</cite> in the hyōjō mode. Since there was no suitable music stand, I asked Kamite to act as one, but it seems I overworked Kamite's arms, and I'm sorry about that. Thank you, Kamite!
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
+                        KAMITE Yuki
+                      </a>
+                      <br/>
+                      <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">
+                        YAMAMOTO Tao
+                      </a>
+                      <br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        MATSUDA Momoka
+                      </a>
+                    </p>
                   </div>
         `
       },
