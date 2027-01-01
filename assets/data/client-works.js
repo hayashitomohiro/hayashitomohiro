@@ -511,8 +511,26 @@ window.WORKS_DATA["client-works"] = {
         "title": "春夏ミニライブ 写真撮影",
         "sub": "春夏",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="春夏ミニライブの様子 1" src="images/haruka-01.jpg"/>
+                    <img alt="春夏ミニライブの様子 2" src="images/haruka-02.jpg"/>
+                    <img alt="春夏ミニライブの様子 3" src="images/haruka-03.jpg"/>
+                    <img alt="春夏ミニライブの様子 4" src="images/haruka-04.jpg"/>
+                    <img alt="春夏ミニライブの様子 5" src="images/haruka-05.jpg"/>
+                    <img alt="春夏ミニライブの様子 6" src="images/haruka-06.jpg"/>
+                  </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      福岡県福岡市東区のテントセンブックスで行われた，シンガーソングライター春夏さんのミニライブで，写真撮影を担当しました。
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/haruka_yakiniku/" rel="noopener noreferrer" target="_blank">
+                        春夏さん
+                      </a><br/>
+                      <a href="https://www.instagram.com/tentosenbooks/" rel="noopener noreferrer" target="_blank">
+                        テントセンブックスさん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -1089,8 +1107,26 @@ window.WORKS_DATA["client-works"] = {
         "title": "Photography for Haruka's mini live",
         "sub": "Haruka",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Haruka's mini live 1" src="images/haruka-01.jpg"/>
+                    <img alt="Haruka's mini live 2" src="images/haruka-02.jpg"/>
+                    <img alt="Haruka's mini live 3" src="images/haruka-03.jpg"/>
+                    <img alt="Haruka's mini live 4" src="images/haruka-04.jpg"/>
+                    <img alt="Haruka's mini live 5" src="images/haruka-05.jpg"/>
+                    <img alt="Haruka's mini live 6" src="images/haruka-06.jpg"/>
+                  </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I worked as the photographer for a mini live by singer-songwriter Haruka, held at Tentosen Books in Higashi Ward, Fukuoka City.
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/haruka_yakiniku/" rel="noopener noreferrer" target="_blank">
+                        Haruka
+                      </a><br/>
+                      <a href="https://www.instagram.com/tentosenbooks/" rel="noopener noreferrer" target="_blank">
+                        Tentosen Books
+                      </a>
+                    </p>
                   </div>
         `
       },
