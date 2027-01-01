@@ -47,7 +47,7 @@ window.WORKS_DATA['music'] = {
         ],
         "works": [
           {
-            "id": "kafune",
+            "id": "cafune",
             "listDate": "2026.10.21",
             "listTitle": "カフネ／朝比奈御空",
             "listNote": "楽曲提供",
@@ -969,13 +969,13 @@ window.WORKS_DATA['music'] = {
         ],
         "works": [
           {
-            "id": "kafune",
+            "id": "cafune",
             "listDate": "2026.10.21",
-            "listTitle": "Kafune／ASAHINA Misora",
+            "listTitle": "Cafuné／ASAHINA Misora",
             "listNote": "client work",
-            "pageTitle": "Kafune／ASAHINA Misora",
+            "pageTitle": "Cafuné／ASAHINA Misora",
             "date": "2026.10.21",
-            "title": "Kafune／ASAHINA Misora",
+            "title": "Cafuné／ASAHINA Misora",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -987,7 +987,7 @@ window.WORKS_DATA['music'] = {
               </div>
               <div class="cwd-description cwd-description--justify">
                 <p>
-                  I composed and arranged <cite>Kafune</cite>, an original song by ASAHINA Misora, and also made its music video. I aimed for an arrangement that could only come out of a home-recording setup without high-end equipment, and for a somewhat experimental sound and structure that departs from what I think of as ordinary pop music. I hope it has become a song unlike Asahina's earlier ones, one that gently draws you into a soft doze.
+                  I composed and arranged <cite>Cafuné</cite>, an original song by ASAHINA Misora, and also made its music video. I aimed for an arrangement that could only come out of a home-recording setup without high-end equipment, and for a somewhat experimental sound and structure that departs from what I think of as ordinary pop music. I hope it has become a song unlike Asahina's earlier ones, one that gently draws you into a soft doze.
                 </p>
                 <p>
                   <a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a>

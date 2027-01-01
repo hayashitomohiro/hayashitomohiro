@@ -212,7 +212,20 @@ for (const [from, to] of Object.entries(RENAMED)) {
   }
 }
 
-// 5) CSS・画像をコピー
+// 5) 作品の id（URLの最後の部分）を変えたときは、ここに「カテゴリ/古いid": "新しいid" を足す
+//    古いURLから新しいURLへ自動で移動する
+const RENAMED_IDS = {
+  "music/kafune": "cafune"
+};
+for (const [key, to] of Object.entries(RENAMED_IDS)) {
+  const [cat, from] = key.split("/");
+  for (const lang of ["ja", "en"]) {
+    const newUrl = workUrl(lang, cat, to);
+    write(workUrl(lang, cat, from).slice(1) + "index.html", `<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=${newUrl}"><link rel="canonical" href="${newUrl}"><title>Redirecting…</title></head><body><a href="${newUrl}">${newUrl}</a></body></html>\n`);
+  }
+}
+
+// 6) CSS・画像をコピー
 fs.copyFileSync(path.join(ROOT, "style.css"), path.join(OUT, "style.css"));
 fs.cpSync(path.join(ROOT, "images"), path.join(OUT, "images"), { recursive: true, filter: (s) => !s.endsWith(".DS_Store") });
 
