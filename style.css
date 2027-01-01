@@ -1402,6 +1402,11 @@ body:has(.hero) .copyright {
   aspect-ratio: 297 / 210;
 }
 
+/* 画像を1列に縦に並べる */
+.cwd-gallery.cwd-gallery--stack {
+  grid-template-columns: 1fr;
+}
+
 @media (max-width: 700px) {
   .cwd-gallery {
     grid-template-columns: 1fr;

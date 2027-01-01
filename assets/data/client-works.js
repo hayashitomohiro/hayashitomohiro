@@ -36,6 +36,39 @@ window.WORKS_DATA["client-works"] = {
         `
       },
       {
+        "id": "miyaguchi-transducting",
+        "listDate": "2026.12.2－4",
+        "listTitle": "宮口哲哉個展「Transducting voice across species」写真撮影",
+        "listSub": "宮口哲哉",
+        "pageTitle": "宮口哲哉個展「Transducting voice across species」写真撮影",
+        "date": "2026.12.2–4",
+        "title": "宮口哲哉個展「Transducting voice across species」写真撮影",
+        "sub": "宮口哲哉",
+        "bodyHtml": `
+          <div class="cwd-gallery cwd-gallery--stack">
+                    <img alt="展示の様子 1" src="images/miyaguchi-01.jpg"/>
+                    <img alt="展示の様子 2" src="images/miyaguchi-02.jpg"/>
+                    <img alt="展示の様子 3" src="images/miyaguchi-03.jpg"/>
+                  </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      九州大学大橋キャンパス芸術工学図書館 映像音響ラウンジで開催された，宮口哲哉さんの個展「Transducting voice across species」の写真を撮影しました。
+                    </p>
+                    <p>
+                      以下，展示のステートメントです。
+                    </p>
+                    <p>
+                      本作品では，周囲の個体の鳴き声に反応して発声する習性がある，カエルとコオロギの鳴き声を機械学習技術によってリアルタイムに相互変換し，それぞれの生物に提示する。本来鳴き交わすことのない異種生物の間に新たな音響的関係性を生み出すことで，種を超えたコミュニケーションの可能性を探る。
+                    </p>
+                    <p>
+                      <a href="https://www.tetsuyamiyaguchi.com/#/" rel="noopener noreferrer" target="_blank">
+                        宮口哲哉さん
+                      </a>
+                    </p>
+                  </div>
+        `
+      },
+      {
         "id": "uchunokisetsu",
         "listDate": "2026.7.13",
         "listTitle": "カバー動画「宇宙の季節／Lanndo feat.Eve,suis」ミュージックビデオ",
@@ -627,6 +660,39 @@ window.WORKS_DATA["client-works"] = {
                     <p>
                       <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a><br/>
                       <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a>
+                    </p>
+                  </div>
+        `
+      },
+      {
+        "id": "miyaguchi-transducting",
+        "listDate": "2026.12.2－4",
+        "listTitle": "Photography for MIYAGUCHI Tetsuya's solo exhibition <cite>Transducting voice across species</cite>",
+        "listSub": "MIYAGUCHI Tetsuya",
+        "pageTitle": "Photography for MIYAGUCHI Tetsuya's solo exhibition 'Transducting voice across species'",
+        "date": "2026.12.2–4",
+        "title": "Photography for MIYAGUCHI Tetsuya's solo exhibition \"Transducting voice across species\"",
+        "sub": "MIYAGUCHI Tetsuya",
+        "bodyHtml": `
+          <div class="cwd-gallery cwd-gallery--stack">
+                    <img alt="View of the exhibition 1" src="images/miyaguchi-01.jpg"/>
+                    <img alt="View of the exhibition 2" src="images/miyaguchi-02.jpg"/>
+                    <img alt="View of the exhibition 3" src="images/miyaguchi-03.jpg"/>
+                  </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I photographed <cite>Transducting voice across species</cite>, a solo exhibition by MIYAGUCHI Tetsuya held at the Audio-Visual Lounge of the Design Library, Ohashi Campus, Kyushu University.
+                    </p>
+                    <p>
+                      Below is the statement for the exhibition.
+                    </p>
+                    <p>
+                      In this work, the calls of frogs and crickets, both of which tend to vocalize in response to the calls of surrounding individuals, are converted into one another in real time using machine learning and presented back to each species. By creating a new acoustic relationship between different species that would not normally call to one another, the work explores the possibility of communication beyond species.
+                    </p>
+                    <p>
+                      <a href="https://www.tetsuyamiyaguchi.com/#/" rel="noopener noreferrer" target="_blank">
+                        MIYAGUCHI Tetsuya
+                      </a>
                     </p>
                   </div>
         `
