@@ -223,6 +223,9 @@ window.WORKS_DATA["client-works"] = {
                       </a><br/>
                       <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">
                         山﨑涼光さん
+                      </a><br/>
+                      <a href="https://www.instagram.com/daily_sahanji/" rel="noopener noreferrer" target="_blank">
+                        茶飯事
                       </a>
                     </p>
                   </div>
@@ -681,6 +684,9 @@ window.WORKS_DATA["client-works"] = {
                       </a><br/>
                       <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">
                         YAMASAKI Suzumitsu
+                      </a><br/>
+                      <a href="https://www.instagram.com/daily_sahanji/" rel="noopener noreferrer" target="_blank">
+                        Sahanji
                       </a>
                     </p>
                   </div>
