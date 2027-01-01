@@ -27,8 +27,29 @@ window.WORKS_DATA["event"] = {
         "title": "ライブイベント「すとん 2」出演",
         "sub": "九州大学大橋キャンパス フライパン広場",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-video-wrap">
+                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/PjMIpw7gCd0" title="YouTube video player"></iframe>
+                      </div>
+          <div class="cwd-credits">
+                        <p>企画・出演／<a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">上手勇輝</a>，林朋紘，<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>録音・録画・編集／林朋紘</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      ライブイベント「すとん」は，上手勇輝，林朋紘，山元汰央によって企画・運営されるライブイベントです。各メンバーがそれぞれの研究や関心に基づく実践を継続的に発表し，パフォーマンスを通して自身の表現や思考を探究することを目的としています。
+                    </p>
+                    <p>
+                      第２回で私は，現代音楽家のアリソン・ノウルズの《Make a Salad》と，自分がかねてよりやってみたいと思っていたブレイクビーツというジャンルから着想を得て，野菜のビーツ（Beets）を使ってサラダを作りながら，そこで生じた音を素材としてビート（Beats）を作るというパフォーマンスを行いました。録画が途中でストップしてしまい，記録は途中までですが，この後サラダは私やオーディエンスの方々が美味しくいただきました。
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
+                        上手勇輝さん
+                      </a>
+                      <br/>
+                      <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">
+                        山元汰央さん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -89,7 +110,7 @@ window.WORKS_DATA["event"] = {
         "id": "flow-er",
         "listDate": "2026.3.24",
         "listTitle": "ライブイベント「Flow+er」出演",
-        "listSub": "福岡市植物園</br>温室広場前",
+        "listSub": "福岡市植物園<br/>温室広場前",
         "pageTitle": "ライブイベント「Flow+er」出演",
         "date": "2026.3.24",
         "title": "ライブイベント「Flow+er」出演",
@@ -147,7 +168,7 @@ window.WORKS_DATA["event"] = {
         "id": "ozm-sis-vol2",
         "listDate": "2025.7.26",
         "listTitle": "ライブイベント「ozm_sis vol.2」出演",
-        "listSub": "Artist Cafe Fukuoka</br>Grand Studio",
+        "listSub": "Artist Cafe Fukuoka<br/>Grand Studio",
         "pageTitle": "ライブイベント「ozm_sis vol.2」出演",
         "date": "2025.7.26",
         "title": "ライブイベント「ozm_sis vol.2」出演",
@@ -177,7 +198,7 @@ window.WORKS_DATA["event"] = {
                       <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
                         松田百叶さん
                       </a>
-                      </br>
+                      <br/>
                       <a href="https://www.instagram.com/ozm_sis/" rel="noopener noreferrer" target="_blank">
                         ozm_sis
                       </a>
@@ -247,8 +268,29 @@ window.WORKS_DATA["event"] = {
         "title": "Live event \"Suton 2\" (performer)",
         "sub": "Frying Pan Plaza, Kyushu University Ohashi Campus",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-video-wrap">
+                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/PjMIpw7gCd0" title="YouTube video player"></iframe>
+                      </div>
+          <div class="cwd-credits">
+                        <p>Planning, Performance: <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">KAMITE Yuki</a>, HAYASHI Tomohiro, <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Recording, Filming, Editing: HAYASHI Tomohiro</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      <cite>Suton</cite> is a live event planned and run by KAMITE Yuki, HAYASHI Tomohiro, and YAMAMOTO Tao. Each member regularly presents practices grounded in their own research and interests, with the aim of exploring their own expression and thinking through performance.
+                    </p>
+                    <p>
+                      For the second edition, I drew inspiration from Alison Knowles's <cite>Make a Salad</cite> and from breakbeat, a genre I had long wanted to try. In the performance, I made a salad with beets while using the sounds it produced as material to build beats. The recording stopped partway through, so the documentation is incomplete, but the salad was afterward enjoyed by me and the audience.
+                    </p>
+                    <p>
+                      <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
+                        KAMITE Yuki
+                      </a>
+                      <br/>
+                      <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">
+                        YAMAMOTO Tao
+                      </a>
+                    </p>
                   </div>
         `
       },
