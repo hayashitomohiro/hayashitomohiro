@@ -60,7 +60,7 @@ window.WORKS_DATA['music'] = {
                 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/M7oJKQcXiAE" title="YouTube video player"></iframe>
               </div>
               <div class="cwd-credits">
-                <p>Lyrics，Vocal，Cast／<a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">朝比奈御空</a></p>
+                <p>Lyrics，Vocal，Cast／<a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">朝比奈御空</a></p>
                 <p>Music，Video／照山紅葉</p>
               </div>
               <div class="cwd-description cwd-description--justify">
@@ -68,7 +68,7 @@ window.WORKS_DATA['music'] = {
                   朝比奈御空さんのオリジナル曲《カフネ》の作編曲およびミュージックビデオを担当いたしました。ハイエンドの機材を用いることのない，宅録という環境の中でしかできないアレンジかつ，自分が思う普通のポップミュージックとは異なるやや実験的なサウンド・構成となるように意識しました。優しいまどろみへ誘うような，今までの朝比奈さんの楽曲とはまた違った一曲になっていれば幸いです。
                 </p>
                 <p>
-                  <a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">朝比奈御空さん</a>
+                  <a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">朝比奈御空さん</a>
                 </p>
               </div>
             `
@@ -473,7 +473,7 @@ window.WORKS_DATA['music'] = {
                       </div>
               <div class="cwd-credits">
                         <p>All／照山紅葉</p>
-                        <p>Special Thanks／<a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">朝比奈御空</a>，<a href="https://www.instagram.com/ikuta_neo?igsh=Y3A3enZlbmEwajho&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">生田ねお</a>，<a href="https://x.com/RyoheyNakamura" rel="noopener noreferrer" target="_blank">Ryohey Nakamura</a>，<a href="https://www.instagram.com/taian.pic/" rel="noopener noreferrer" target="_blank">TAIAN</a>
+                        <p>Special Thanks／<a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">朝比奈御空</a>，<a href="https://www.instagram.com/ikuta_neo?igsh=Y3A3enZlbmEwajho&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">生田ねお</a>，<a href="https://x.com/RyoheyNakamura" rel="noopener noreferrer" target="_blank">Ryohey Nakamura</a>，<a href="https://www.instagram.com/taian.pic/" rel="noopener noreferrer" target="_blank">TAIAN</a>
                         </p>
                       </div>
               <div class="cwd-description">
@@ -982,7 +982,7 @@ window.WORKS_DATA['music'] = {
                 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/M7oJKQcXiAE" title="YouTube video player"></iframe>
               </div>
               <div class="cwd-credits">
-                <p>Lyrics, Vocal, Cast: <a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a></p>
+                <p>Lyrics, Vocal, Cast: <a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a></p>
                 <p>Music, Video: TERUYAMA Momiji</p>
               </div>
               <div class="cwd-description cwd-description--justify">
@@ -990,7 +990,7 @@ window.WORKS_DATA['music'] = {
                   I composed and arranged <cite>Cafuné</cite>, an original song by ASAHINA Misora, and also made its music video. I aimed for an arrangement that could only come out of a home-recording setup without high-end equipment, and for a somewhat experimental sound and structure that departs from what I think of as ordinary pop music. I hope it has become a song unlike Asahina's earlier ones, one that gently draws you into a soft doze.
                 </p>
                 <p>
-                  <a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a>
+                  <a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a>
                 </p>
               </div>
             `
@@ -1253,7 +1253,7 @@ window.WORKS_DATA['music'] = {
               </div>
               <div class="cwd-credits">
                 <p>All: TERUYAMA Momiji</p>
-                <p>Special Thanks: <a href="https://x.com/Misora_Musik" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a>, <a href="https://www.instagram.com/ikuta_neo?igsh=Y3A3enZlbmEwajho&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">IKUTA Neo</a>, <a href="https://x.com/RyoheyNakamura" rel="noopener noreferrer" target="_blank">Ryohey Nakamura</a>, <a href="https://www.instagram.com/taian.pic/" rel="noopener noreferrer" target="_blank">TAIAN</a></p>
+                <p>Special Thanks: <a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">ASAHINA Misora</a>, <a href="https://www.instagram.com/ikuta_neo?igsh=Y3A3enZlbmEwajho&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">IKUTA Neo</a>, <a href="https://x.com/RyoheyNakamura" rel="noopener noreferrer" target="_blank">Ryohey Nakamura</a>, <a href="https://www.instagram.com/taian.pic/" rel="noopener noreferrer" target="_blank">TAIAN</a></p>
               </div>
               <div class="cwd-description">
                 <p>Lyrics (English translation)</p>
