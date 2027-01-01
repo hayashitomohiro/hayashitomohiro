@@ -1397,6 +1397,11 @@ body:has(.hero) .copyright {
   aspect-ratio: 16 / 9;
 }
 
+/* A4 横（約 1.414:1）の横長画像 */
+.cwd-gallery img.is-a4-landscape {
+  aspect-ratio: 297 / 210;
+}
+
 @media (max-width: 700px) {
   .cwd-gallery {
     grid-template-columns: 1fr;

@@ -184,7 +184,7 @@ ${main}
 </div>
 </main>
 </div>
-<div class="copyright">© 2026 HAYASHI Tomohiro.</div>
+<div class="copyright">© 2027 HAYASHI Tomohiro.</div>
 </body>
 </html>
 `;

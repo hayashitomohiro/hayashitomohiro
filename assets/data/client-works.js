@@ -224,7 +224,7 @@ window.WORKS_DATA["client-works"] = {
           <div class="cwd-credits">
                         <p>Photographs, Words／<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
                         <p>Direction／林朋紘</p>
-                        <p>Design／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
+                        <p>Graphic Designer／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -370,7 +370,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
-                        <p>Design／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
+                        <p>Graphic Designer／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -390,15 +390,37 @@ window.WORKS_DATA["client-works"] = {
       {
         "id": "toroi-mv",
         "listDate": "2025.10.19",
-        "listTitle": "ミュージックビデオ「とろい／AKASAKI」写真提供",
+        "listTitle": "リリックビデオ「とろい／AKASAKI」写真提供",
         "listSub": "崎村宙央",
-        "pageTitle": "ミュージックビデオ「とろい／AKASAKI」写真提供",
+        "pageTitle": "リリックビデオ「とろい／AKASAKI」写真提供",
         "date": "2025.10.19",
-        "title": "ミュージックビデオ「とろい／AKASAKI」写真提供",
+        "title": "リリックビデオ「とろい／AKASAKI」写真提供",
         "sub": "崎村宙央",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="リリックビデオ「とろい」の一場面 1" class="is-a4-landscape" src="images/toloi-01.jpg"/>
+                    <img alt="リリックビデオ「とろい」の一場面 2" class="is-a4-landscape" src="images/toloi-02.jpg"/>
+                    <img alt="リリックビデオ「とろい」の一場面 3" class="is-a4-landscape" src="images/toloi-03.jpg"/>
+                    <img alt="リリックビデオ「とろい」の一場面 4" class="is-a4-landscape" src="images/toloi-04.jpg"/>
+                    <img alt="リリックビデオ「とろい」の一場面 5" class="is-a4-landscape" src="images/toloi-05.jpg"/>
+                    <img alt="リリックビデオ「とろい」の一場面 6" class="is-a4-landscape" src="images/toloi-06.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Director, Animator／<a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">崎村宙央</a></p>
+                        <p>Photographer／林朋紘</p>
+                        <p>Dancer, Rotoscope Actor／山本桐依</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      崎村宙央さんがディレクターを務めた，AKASAKIさんの楽曲《とろい》のリリックビデオに，フォトグラファーとして参加しました。私が日々撮り溜めてきた写真の中から選ばれたものが，映像の中で使われています。
+                    </p>
+                    <div class="cwd-video-wrap">
+                      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BLthD0waKH0" title="YouTube video player"></iframe>
+                    </div>
+                    <p>
+                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">崎村宙央さん</a><br/>
+                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKIさん</a>
+                    </p>
                   </div>
         `
       },
@@ -770,7 +792,7 @@ window.WORKS_DATA["client-works"] = {
           <div class="cwd-credits">
                         <p>Photographs, Words: <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
                         <p>Direction: HAYASHI Tomohiro</p>
-                        <p>Design: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
+                        <p>Graphic Designer: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -916,7 +938,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
-                        <p>Design: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
+                        <p>Graphic Designer: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -936,15 +958,37 @@ window.WORKS_DATA["client-works"] = {
       {
         "id": "toroi-mv",
         "listDate": "2025.10.19",
-        "listTitle": "Photography for the music video <cite>Toloi</cite> by AKASAKI",
+        "listTitle": "Photography for the lyric video <cite>Toloi</cite> by AKASAKI",
         "listSub": "SAKIMURA Sorao",
-        "pageTitle": "Photography for the music video 'Toloi' by AKASAKI",
+        "pageTitle": "Photography for the lyric video 'Toloi' by AKASAKI",
         "date": "2025.10.19",
-        "title": "Photography for the music video \"Toloi\" by AKASAKI",
+        "title": "Photography for the lyric video \"Toloi\" by AKASAKI",
         "sub": "SAKIMURA Sorao",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="A scene from the lyric video for Toloi 1" class="is-a4-landscape" src="images/toloi-01.jpg"/>
+                    <img alt="A scene from the lyric video for Toloi 2" class="is-a4-landscape" src="images/toloi-02.jpg"/>
+                    <img alt="A scene from the lyric video for Toloi 3" class="is-a4-landscape" src="images/toloi-03.jpg"/>
+                    <img alt="A scene from the lyric video for Toloi 4" class="is-a4-landscape" src="images/toloi-04.jpg"/>
+                    <img alt="A scene from the lyric video for Toloi 5" class="is-a4-landscape" src="images/toloi-05.jpg"/>
+                    <img alt="A scene from the lyric video for Toloi 6" class="is-a4-landscape" src="images/toloi-06.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Director, Animator: <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">SAKIMURA Sorao</a></p>
+                        <p>Photographer: HAYASHI Tomohiro</p>
+                        <p>Dancer, Rotoscope Actor: YAMAMOTO Kirie</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I took part as a photographer in the lyric video for AKASAKI's song <cite>Toloi</cite>, directed by SAKIMURA Sorao. Photographs selected from those I take day to day are used in the video.
+                    </p>
+                    <div class="cwd-video-wrap">
+                      <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/BLthD0waKH0" title="YouTube video player"></iframe>
+                    </div>
+                    <p>
+                      <a href="https://soraosakimura.info/" rel="noopener noreferrer" target="_blank">SAKIMURA Sorao</a><br/>
+                      <a href="https://akasaki.red/" rel="noopener noreferrer" target="_blank">AKASAKI</a>
+                    </p>
                   </div>
         `
       },
