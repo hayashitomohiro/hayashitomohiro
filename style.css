@@ -1458,6 +1458,18 @@ body:has(.hero) .copyright {
   margin-bottom: 32px;
 }
 
+/* 本文の途中に入れる画像（元の比率のまま表示） */
+.cwd-figure {
+  margin: 0 0 24px;
+  max-width: 720px;
+}
+
+.cwd-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .cwd-description--justify p {
   text-align: justify;
   text-justify: inter-ideograph;

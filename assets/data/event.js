@@ -3,17 +3,40 @@ window.WORKS_DATA["event"] = {
   "ja": {
     "works": [
       {
-        "id": "nothing-happens-0",
-        "listDate": "未定",
-        "listTitle": "映画上映「何も起きない #0」",
-        "listSub": "",
-        "pageTitle": "映画上映「何も起きない #0」",
-        "date": "未定",
-        "title": "映画上映「何も起きない #0」",
-        "sub": null,
+        "id": "freq-261221",
+        "listDate": "2026.12.21",
+        "listTitle": "ライブイベント「freq-261221 freq年末スペシャル2026」映画上映",
+        "listSub": "九州大学大橋キャンパス<br/>音響特殊棟 録音スタジオ",
+        "pageTitle": "ライブイベント「freq-261221 freq年末スペシャル2026」映画上映",
+        "date": "2026.12.21",
+        "title": "ライブイベント「freq-261221 freq年末スペシャル2026」映画上映",
+        "sub": "九州大学大橋キャンパス 音響特殊棟 録音スタジオ",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="上映の様子 1" class="is-wide" src="images/261221freq-01.jpg"/>
+                    <img alt="上映の様子 2" class="is-wide" src="images/261221freq-02.jpg"/>
+                    <img alt="上映の様子 3" class="is-wide" src="images/261221freq-03.jpg"/>
+                    <img alt="上映の様子 4" class="is-wide" src="images/261221freq-04.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Director, Cinematographer, Editor／林朋紘</p>
+                        <p>Cast／私の知人</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      私の所属する城一裕研究室の学生らを中心としたライブイベント「freq年末スペシャル2026」にて，自身初の制作となる映画《なにも起きない #0》を上映しました。私の作品制作の様子や，家や研究室での日々など，私生活を綴った34分の日記映画です。#0とある通り，本作品はプロトタイプですので，いつか本編集を行い，正式に公開できたらなと思っています。
+                    </p>
+                    <p>
+                      また，本イベントのメインビジュアルとして学生部屋の写真を撮影しました。
+                    </p>
+                    <figure class="cwd-figure">
+                      <img alt="「freq年末スペシャル2026」のメインビジュアル" src="images/261221freq-visual.jpg"/>
+                    </figure>
+                    <p>
+                      <a href="https://danc.kyushu-u.ac.jp/events/freq-261221/" rel="noopener noreferrer" target="_blank">
+                        イベントの詳細ページ
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -318,17 +341,40 @@ window.WORKS_DATA["event"] = {
   "en": {
     "works": [
       {
-        "id": "nothing-happens-0",
-        "listDate": "TBA",
-        "listTitle": "Film screening \"nothing happens #0\"",
-        "listSub": "",
-        "pageTitle": "Film screening 'nothing happens #0'",
-        "date": "TBA",
-        "title": "Film screening \"nothing happens #0\"",
-        "sub": null,
+        "id": "freq-261221",
+        "listDate": "2026.12.21",
+        "listTitle": "Live event \"freq-261221 freq Year-End Special 2026\" (film screening)",
+        "listSub": "Acoustic Research Center,<br/>Kyushu University Ohashi Campus",
+        "pageTitle": "Live event 'freq-261221 freq Year-End Special 2026' (film screening)",
+        "date": "2026.12.21",
+        "title": "Live event \"freq-261221 freq Year-End Special 2026\" (film screening)",
+        "sub": "Recording Studio, Acoustic Research Center, Kyushu University Ohashi Campus",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="View of the screening 1" class="is-wide" src="images/261221freq-01.jpg"/>
+                    <img alt="View of the screening 2" class="is-wide" src="images/261221freq-02.jpg"/>
+                    <img alt="View of the screening 3" class="is-wide" src="images/261221freq-03.jpg"/>
+                    <img alt="View of the screening 4" class="is-wide" src="images/261221freq-04.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Director, Cinematographer, Editor: HAYASHI Tomohiro</p>
+                        <p>Cast: People around me</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      At <cite>freq Year-End Special 2026</cite>, a live event centered on students of the JO Kazuhiro Laboratory, to which I belong, I screened <cite>nothing happens #0</cite>, the first film I have ever made. It is a 34-minute diary film that chronicles my private life, from scenes of my creative process to my daily life at home and in the lab. As the \"#0\" suggests, this work is a prototype, and I hope to make a final edit and release it officially someday.
+                    </p>
+                    <p>
+                      I also photographed the students' room for the event's main visual.
+                    </p>
+                    <figure class="cwd-figure">
+                      <img alt="Main visual for freq Year-End Special 2026" src="images/261221freq-visual.jpg"/>
+                    </figure>
+                    <p>
+                      <a href="https://danc.kyushu-u.ac.jp/events/freq-261221/" rel="noopener noreferrer" target="_blank">
+                        Event details
+                      </a>
+                    </p>
                   </div>
         `
       },

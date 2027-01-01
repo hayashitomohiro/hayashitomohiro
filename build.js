@@ -215,7 +215,8 @@ for (const [from, to] of Object.entries(RENAMED)) {
 // 5) 作品の id（URLの最後の部分）を変えたときは、ここに「カテゴリ/古いid": "新しいid" を足す
 //    古いURLから新しいURLへ自動で移動する
 const RENAMED_IDS = {
-  "music/kafune": "cafune"
+  "music/kafune": "cafune",
+  "event/nothing-happens-0": "freq-261221"
 };
 for (const [key, to] of Object.entries(RENAMED_IDS)) {
   const [cat, from] = key.split("/");
