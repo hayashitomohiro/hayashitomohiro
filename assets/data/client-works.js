@@ -108,14 +108,44 @@ window.WORKS_DATA["client-works"] = {
         "id": "hakomarudou-gatsuwaku",
         "listDate": "2026.5.31",
         "listTitle": "古本市「箱○道」写真撮影",
-        "listSub": "ガツワク書店",
+        "listSub": "がっつり書店",
         "pageTitle": "古本市「箱○道」写真撮影",
         "date": "2026.5.31",
         "title": "古本市「箱○道」写真撮影",
-        "sub": "ガツワク書店",
+        "sub": "がっつり書店",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="がっつり書店の出店の様子 1" src="images/gatsuwaku-01.jpg"/>
+                    <img alt="がっつり書店の出店の様子 2" src="images/gatsuwaku-02.jpg"/>
+                    <img alt="がっつり書店の出店の様子 3" src="images/gatsuwaku-03.jpg"/>
+                    <img alt="がっつり書店の出店の様子 4" src="images/gatsuwaku-04.jpg"/>
+                    <img alt="がっつり書店の出店の様子 5" src="images/gatsuwaku-05.jpg"/>
+                    <img alt="がっつり書店の出店の様子 6" src="images/gatsuwaku-06.jpg"/>
+                    <img alt="がっつり書店の出店の様子 7" src="images/gatsuwaku-07.jpg"/>
+                    <img alt="がっつり書店の出店の様子 8" src="images/gatsuwaku-08.jpg"/>
+                    <img alt="がっつり書店の出店の様子 9" src="images/gatsuwaku-09.jpg"/>
+                    <img alt="がっつり書店の出店の様子 10" src="images/gatsuwaku-10.jpg"/>
+                    <img alt="がっつり書店の出店の様子 11" src="images/gatsuwaku-11.jpg"/>
+                    <img alt="がっつり書店の出店の様子 12" src="images/gatsuwaku-12.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      福岡県福岡市東区の筥崎宮で開催された古本市「箱○道」に出店された，がっつり書店さんの写真撮影を担当しました。昨年に続き，２回目の撮影です。がっつり書店さんは，昨年の「こっそり書店」から屋号を改められたそうです。昨年はあいにくの雨でしたが，今年は快晴に恵まれ，日差しの強い暑い一日となりました。
+                    </p>
+                    <p>
+                      <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
+                        HAKOMARUDO
+                      </a><br/>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        がっつり書店さん
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        松田百叶さん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -498,14 +528,44 @@ window.WORKS_DATA["client-works"] = {
         "id": "hakomarudou-gatsuwaku",
         "listDate": "2026.5.31",
         "listTitle": "Photography for used book fair \"Hakomarudo\"",
-        "listSub": "Gatsuwaku Books",
+        "listSub": "Gattsuri Books",
         "pageTitle": "Photography for used book fair 'Hakomarudo'",
         "date": "2026.5.31",
         "title": "Photography for used book fair \"Hakomarudo\"",
-        "sub": "Gatsuwaku Books",
+        "sub": "Gattsuri Books",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Gattsuri Books at the fair 1" src="images/gatsuwaku-01.jpg"/>
+                    <img alt="Gattsuri Books at the fair 2" src="images/gatsuwaku-02.jpg"/>
+                    <img alt="Gattsuri Books at the fair 3" src="images/gatsuwaku-03.jpg"/>
+                    <img alt="Gattsuri Books at the fair 4" src="images/gatsuwaku-04.jpg"/>
+                    <img alt="Gattsuri Books at the fair 5" src="images/gatsuwaku-05.jpg"/>
+                    <img alt="Gattsuri Books at the fair 6" src="images/gatsuwaku-06.jpg"/>
+                    <img alt="Gattsuri Books at the fair 7" src="images/gatsuwaku-07.jpg"/>
+                    <img alt="Gattsuri Books at the fair 8" src="images/gatsuwaku-08.jpg"/>
+                    <img alt="Gattsuri Books at the fair 9" src="images/gatsuwaku-09.jpg"/>
+                    <img alt="Gattsuri Books at the fair 10" src="images/gatsuwaku-10.jpg"/>
+                    <img alt="Gattsuri Books at the fair 11" src="images/gatsuwaku-11.jpg"/>
+                    <img alt="Gattsuri Books at the fair 12" src="images/gatsuwaku-12.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I worked as a photographer for Gattsuri Books, which had a booth at the used book fair <cite>Hakomarudo</cite>, held at Hakozaki Shrine in Higashi Ward, Fukuoka City. Following last year, this was my second time photographing for them. I heard that they changed their shop name this year, from Kossori Books to Gattsuri Books. Last year it unfortunately rained, but this year the sky was perfectly clear, and it turned out to be a hot day under strong sunshine.
+                    </p>
+                    <p>
+                      <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
+                        HAKOMARUDO
+                      </a><br/>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        Gattsuri Books
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        MATSUDA Momoka
+                      </a>
+                    </p>
                   </div>
         `
       },
