@@ -39,7 +39,7 @@ window.WORKS_DATA["event"] = {
                       ライブイベント「すとん」は，上手勇輝，林朋紘，山元汰央によって企画・運営されるライブイベントです。各メンバーがそれぞれの研究や関心に基づく実践を継続的に発表し，パフォーマンスを通して自身の表現や思考を探究することを目的としています。
                     </p>
                     <p>
-                      第２回で私は，現代音楽家のアリソン・ノウルズの《Make a Salad》と，自分がかねてよりやってみたいと思っていたブレイクビーツというジャンルから着想を得て，野菜のビーツ（Beets）を使ってサラダを作りながら，そこで生じた音を素材としてビート（Beats）を作るというパフォーマンスを行いました。録画が途中でストップしてしまい，記録は途中までですが，この後サラダは私やオーディエンスの方々が美味しくいただきました。
+                      第２回で私は，現代音楽家のアリソン・ノウルズの《Make a Salad》と，自分がかねてよりやってみたいと思っていたブレイクビーツというジャンルから着想を得て，野菜のビーツ（Beets）を使ってサラダを作りながら，そこで生じた音を素材としてビート（Beats）を作るというパフォーマンスを行いました。録画が途中でストップしてしまい，尻切れトンボですが，この後サラダは私やオーディエンスの方々が美味しくいただきました。
                     </p>
                     <p>
                       <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
@@ -272,7 +272,7 @@ window.WORKS_DATA["event"] = {
                         <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/PjMIpw7gCd0" title="YouTube video player"></iframe>
                       </div>
           <div class="cwd-credits">
-                        <p>Planning, Performance: <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">KAMITE Yuki</a>, HAYASHI Tomohiro, <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Organizing, Performance: <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">KAMITE Yuki</a>, HAYASHI Tomohiro, <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
                         <p>Recording, Filming, Editing: HAYASHI Tomohiro</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
@@ -280,7 +280,7 @@ window.WORKS_DATA["event"] = {
                       <cite>Suton</cite> is a live event planned and run by KAMITE Yuki, HAYASHI Tomohiro, and YAMAMOTO Tao. Each member regularly presents practices grounded in their own research and interests, with the aim of exploring their own expression and thinking through performance.
                     </p>
                     <p>
-                      For the second edition, I drew inspiration from Alison Knowles's <cite>Make a Salad</cite> and from breakbeat, a genre I had long wanted to try. In the performance, I made a salad with beets while using the sounds it produced as material to build beats. The recording stopped partway through, so the documentation is incomplete, but the salad was afterward enjoyed by me and the audience.
+                      For the second edition, I drew inspiration from Alison Knowles's <cite>Make a Salad</cite> and from breakbeat, a genre I had long wanted to try. In the performance, I made a salad with beets while using the sounds it produced as material to build beats. The recording stopped partway through, so the video cuts off abruptly, but the salad was afterward enjoyed by me and the audience.
                     </p>
                     <p>
                       <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">
