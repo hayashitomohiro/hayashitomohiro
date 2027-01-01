@@ -28,7 +28,7 @@ window.WORKS_DATA["client-works"] = {
                     <p>
                       <a href="https://misoraasahina.com/" rel="noopener noreferrer" target="_blank">
                         朝比奈御空さん
-                      </a></br>
+                      </a><br/>
                       <a href="https://www.instagram.com/ikuta_neo?igsh=Y3A3enZlbmEwajho&utm_source=qr" rel="noopener noreferrer" target="_blank">
                         生田ねおさん
                       </a>

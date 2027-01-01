@@ -201,13 +201,40 @@ window.WORKS_DATA["event"] = {
         "listDate": "2025.10.11",
         "listTitle": "レセプションイベント「Dissolving Dimensions」出演",
         "listSub": "台湾・台南市<br/>絕對空間｜Absolute Space for the Arts",
-        "pageTitle": "台湾・台南市 レセプションイベント「Dissolving Dimensions」出演",
+        "pageTitle": "レセプションイベント「Dissolving Dimensions」出演",
         "date": "2025.10.11",
         "title": "レセプションイベント「Dissolving Dimensions」出演",
-        "sub": "絕對空間｜Absolute Space for the Arts",
+        "sub": "台湾・台南市 絕對空間｜Absolute Space for the Arts",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="パフォーマンスの様子" class="is-wide" src="images/dissolving_dimensions_live.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Diffractive relationship／<a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Guitar, Vocal／林朋紘</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      黃德馨さんのキュレーションによる二人展「維度消融 ‒Dissolving Dimensions」のレセプションイベントにて，山元さんと共同でパフォーマンスを行いました。
+                    </p>
+                    <p>
+                      山元さんが自身の作品《回折する関係》（2025）を楽器として演奏し，それに合わせて私がギターと歌による即興演奏を行いました。演奏は山元さんの独奏から始まり，徐々に私が加わって盛り上がりを迎えたのち，私の独奏へと引き継がれる構成としました。この流れを通して，両者の実践を一つの演奏の中で融合させることを試みました。
+                    </p>
+                    <p>
+                      <a href="https://artistcafe.jp/event/1994/" rel="noopener noreferrer" target="_blank">
+                        Artist Cafe Fukuokaによる展示の紹介
+                      </a><br/>
+                      <a href="https://absoluteart.space/14608883" rel="noopener noreferrer" target="_blank">
+                        絕對空間による展示の紹介
+                      </a><br/>
+                      <br/>
+                      <a href="https://www.instagram.com/dexin___/" rel="noopener noreferrer" target="_blank">
+                        黃德馨さん
+                      </a><br/>
+                      <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">
+                        山元汰央さん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -494,8 +521,35 @@ window.WORKS_DATA["event"] = {
         "title": "Reception event for \"Dissolving Dimensions\" (performer)",
         "sub": "Absolute Space for the Arts, Tainan, Taiwan",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="View of the performance" class="is-wide" src="images/dissolving_dimensions_live.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Diffractive relationship: <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Guitar, Vocal: HAYASHI Tomohiro</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      At the reception event for the two-person exhibition <cite>Dissolving Dimensions</cite> (維度消融), curated by HUANG Dexin, I gave a collaborative performance with YAMAMOTO Tao.
+                    </p>
+                    <p>
+                      Yamamoto performed on their own work <cite>Diffractive relationship</cite> (2025), using it as an instrument, while I improvised with guitar and voice alongside it. The performance began as a solo by Yamamoto; I gradually joined in, and after building to a climax, it passed into a solo of my own. Through this flow, we sought to merge our two practices within a single performance.
+                    </p>
+                    <p>
+                      <a href="https://artistcafe.jp/event/1994/" rel="noopener noreferrer" target="_blank">
+                        Introduction of the exhibition by Artist Cafe Fukuoka
+                      </a><br/>
+                      <a href="https://absoluteart.space/14608883" rel="noopener noreferrer" target="_blank">
+                        Introduction of the exhibition by Absolute Space for the Arts
+                      </a><br/>
+                      <br/>
+                      <a href="https://www.instagram.com/dexin___/" rel="noopener noreferrer" target="_blank">
+                        HUANG Dexin
+                      </a><br/>
+                      <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">
+                        YAMAMOTO Tao
+                      </a>
+                    </p>
                   </div>
         `
       },

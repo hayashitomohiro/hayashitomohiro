@@ -1392,6 +1392,11 @@ body:has(.hero) .copyright {
   aspect-ratio: 210 / 297;
 }
 
+/* 16:9 の横長画像 */
+.cwd-gallery img.is-wide {
+  aspect-ratio: 16 / 9;
+}
+
 @media (max-width: 700px) {
   .cwd-gallery {
     grid-template-columns: 1fr;

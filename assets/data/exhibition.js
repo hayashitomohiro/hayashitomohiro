@@ -5,11 +5,11 @@ window.WORKS_DATA["exhibition"] = {
       {
         "id": "dissolving-dimensions",
         "listDate": "2025.10.11－11.9",
-        "listTitle": "二人展「Dissolving Dimentions」",
+        "listTitle": "二人展「Dissolving Dimensions」",
         "listSub": "台湾・台南市<br/>絕對空間｜Absolute Space for the Arts",
-        "pageTitle": "二人展「Dissolving Dimentions」",
+        "pageTitle": "二人展「Dissolving Dimensions」",
         "date": "2025.10.11－11.9",
-        "title": "二人展「Dissolving Dimentions」",
+        "title": "二人展「Dissolving Dimensions」",
         "sub": "台湾・台南市 絕對空間｜Absolute Space for the Arts",
         "bodyHtml": `
           <div class="cwd-gallery">
@@ -29,14 +29,14 @@ window.WORKS_DATA["exhibition"] = {
                     <p>
                       <a href="https://artistcafe.jp/event/1994/" rel="noopener noreferrer" target="_blank">
                         Artist Cafe Fukuokaによる展示の紹介
-                      </a></br>
+                      </a><br/>
                       <a href="https://absoluteart.space/14608883" rel="noopener noreferrer" target="_blank">
                         絕對空間による展示の紹介
-                      </a></br>
-                      </br>
+                      </a><br/>
+                      <br/>
                       <a href="https://www.instagram.com/dexin___/" rel="noopener noreferrer" target="_blank">
                         黃德馨さん
-                      </a></br>
+                      </a><br/>
                       <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">
                         山元汰央さん
                       </a>
@@ -48,7 +48,7 @@ window.WORKS_DATA["exhibition"] = {
         "id": "beyond_the_window",
         "listDate": "2025.9.30－10.26",
         "listTitle": "写真展「窓の向こう」",
-        "listSub": "福岡市東図書館</br>市民ギャラリー",
+        "listSub": "福岡市東図書館<br/>市民ギャラリー",
         "pageTitle": "写真展「窓の向こう」",
         "date": "2025.9.30－10.26",
         "title": "写真展「窓の向こう」",
@@ -62,7 +62,7 @@ window.WORKS_DATA["exhibition"] = {
                   </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      <cite>窓の向こうの景色を眺めるとき，窓のことを意識しません。</br>本当は，窓は景色の前に立ちはだかっているし，景色を切り取っています。</br>目にしていても，全てを見ているわけではありません。</br>私たちがカメラで切り取った景色を並べました。</cite>
+                      <cite>窓の向こうの景色を眺めるとき，窓のことを意識しません。<br/>本当は，窓は景色の前に立ちはだかっているし，景色を切り取っています。<br/>目にしていても，全てを見ているわけではありません。<br/>私たちがカメラで切り取った景色を並べました。</cite>
                     </p>
                     <p>
                     写真家の松田百叶さんとの共同企画。福岡市東図書館にお声がけいただき，市民ギャラリーでの展示を行いました。カメラを通した視覚を窓越しの景色として捉え，各々が日々撮り溜めてきた写真から100枚ずつ選出し，展示を構成しました。
@@ -73,7 +73,7 @@ window.WORKS_DATA["exhibition"] = {
                     <p>
                       <a href="https://fukuoka-east-library.com/" rel="noopener noreferrer" target="_blank">
                         福岡市東図書館
-                      </a></br>
+                      </a><br/>
                       <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
                         松田百叶さん
                       </a>
@@ -134,11 +134,11 @@ window.WORKS_DATA["exhibition"] = {
       {
         "id": "dissolving-dimensions",
         "listDate": "2025.10.11－11.9",
-        "listTitle": "Two-person exhibition \"Dissolving Dimentions\"",
-        "listSub": "Absolute Space for the Arts,</br>Tainan, Taiwan",
-        "pageTitle": "Two-person exhibition 'Dissolving Dimentions'",
+        "listTitle": "Two-person exhibition \"Dissolving Dimensions\"",
+        "listSub": "Absolute Space for the Arts,<br/>Tainan, Taiwan",
+        "pageTitle": "Two-person exhibition 'Dissolving Dimensions'",
         "date": "2025.10.11－11.9",
-        "title": "Two-person exhibition \"Dissolving Dimentions\"",
+        "title": "Two-person exhibition \"Dissolving Dimensions\"",
         "sub": "Absolute Space for the Arts, Tainan, Taiwan",
         "bodyHtml": `
           <div class="cwd-gallery">
@@ -155,14 +155,14 @@ window.WORKS_DATA["exhibition"] = {
                     <p>
                       <a href="https://artistcafe.jp/event/1994/" rel="noopener noreferrer" target="_blank">
                         Introduction of the exhibition by Artist Cafe Fukuoka
-                      </a></br>
+                      </a><br/>
                       <a href="https://absoluteart.space/14608883" rel="noopener noreferrer" target="_blank">
                         Introduction of the exhibition by Absolute Space for the Arts
-                      </a></br>
-                      </br>
+                      </a><br/>
+                      <br/>
                       <a href="https://www.instagram.com/dexin___/" rel="noopener noreferrer" target="_blank">
                         HUANG Dexin
-                      </a></br>
+                      </a><br/>
                       <a href="https://www.instagram.com/tao_yamamoto" rel="noopener noreferrer" target="_blank">
                         YAMAMOTO Tao
                       </a>
@@ -199,7 +199,7 @@ window.WORKS_DATA["exhibition"] = {
                     <p>
                       <a href="https://fukuoka-east-library.com/" rel="noopener noreferrer" target="_blank">
                         Fukuoka Higashi Library
-                      </a></br>
+                      </a><br/>
                       <a href="https://www.instagram.com/omochi__gome/" rel="noopener noreferrer" target="_blank">
                         MATSUDA Momoka
                       </a>
@@ -211,7 +211,7 @@ window.WORKS_DATA["exhibition"] = {
         "id": "refractive-mediums",
         "listDate": "2025.6.23－6.26",
         "listTitle": "Group exhibition \"refractive mediums\"",
-        "listSub": "Studio 6, Multi Purpose Building,</br>Kyushu University Ohashi Campus",
+        "listSub": "Studio 6, Multi Purpose Building,<br/>Kyushu University Ohashi Campus",
         "pageTitle": "Group exhibition 'refractive mediums'",
         "date": "2025.6.23－6.26",
         "title": "Group exhibition \"refractive mediums\"",
@@ -231,7 +231,7 @@ window.WORKS_DATA["exhibition"] = {
         "id": "field-recording-practice",
         "listDate": "2025.5.12－5.16",
         "listTitle": "Solo exhibition \"Field Recording and Its Practice\"",
-        "listSub": "Visual & Audio Lounge, Design Library,</br>Kyushu University Ohashi Campus",
+        "listSub": "Visual & Audio Lounge, Design Library,<br/>Kyushu University Ohashi Campus",
         "pageTitle": "Solo exhibition 'Field Recording and Its Practice'",
         "date": "2025.5.12－5.16",
         "title": "Solo exhibition \"Field Recording and Its Practice\"",
