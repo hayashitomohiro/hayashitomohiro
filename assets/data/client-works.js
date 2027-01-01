@@ -472,8 +472,32 @@ window.WORKS_DATA["client-works"] = {
         "title": "古本市「箱○道」写真撮影",
         "sub": "こっそり書店",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="こっそり書店の出店の様子 1" src="images/kossori-01.jpg"/>
+                    <img alt="こっそり書店の出店の様子 2" src="images/kossori-02.jpg"/>
+                    <img alt="こっそり書店の出店の様子 3" src="images/kossori-03.jpg"/>
+                    <img alt="こっそり書店の出店の様子 4" src="images/kossori-04.jpg"/>
+                    <img alt="こっそり書店の出店の様子 5" src="images/kossori-05.jpg"/>
+                    <img alt="こっそり書店の出店の様子 6" src="images/kossori-06.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      福岡県福岡市東区の筥崎宮で開催された古本市「箱○道」に出店された，こっそり書店さんの写真撮影を担当しました。あいにくの冷たい雨の日でしたが，皆さんが雨から本を守りながら，熱心に古本と向き合っている姿が印象的でした。
+                    </p>
+                    <p>
+                      <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
+                        HAKOMARUDO
+                      </a><br/>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        こっそり書店さん
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        松田百叶さん
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -1026,8 +1050,32 @@ window.WORKS_DATA["client-works"] = {
         "title": "Photography for used book fair \"Hakomarudo\"",
         "sub": "Kossori Books",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Kossori Books at the fair 1" src="images/kossori-01.jpg"/>
+                    <img alt="Kossori Books at the fair 2" src="images/kossori-02.jpg"/>
+                    <img alt="Kossori Books at the fair 3" src="images/kossori-03.jpg"/>
+                    <img alt="Kossori Books at the fair 4" src="images/kossori-04.jpg"/>
+                    <img alt="Kossori Books at the fair 5" src="images/kossori-05.jpg"/>
+                    <img alt="Kossori Books at the fair 6" src="images/kossori-06.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I worked as a photographer for Kossori Books, which had a booth at the used book fair <cite>Hakomarudo</cite>, held at Hakozaki Shrine in Higashi Ward, Fukuoka City. It was unfortunately a cold, rainy day, but what stayed with me was the sight of everyone shielding the books from the rain while browsing the used books with great enthusiasm.
+                    </p>
+                    <p>
+                      <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
+                        HAKOMARUDO
+                      </a><br/>
+                      <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
+                        Kossori Books
+                      </a><br/>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">
+                        MATSUDA Momoka
+                      </a>
+                    </p>
                   </div>
         `
       },
