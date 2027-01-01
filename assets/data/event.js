@@ -142,8 +142,30 @@ window.WORKS_DATA["event"] = {
         "title": "ライブイベント「Flow+er」出演",
         "sub": "福岡市植物園 温室広場前",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="Flow+er のフライヤー" class="is-portrait" src="images/flow%2Ber.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing／<a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">島瑠翔</a></p>
+                        <p>Vocal, Guitar／林朋紘</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      2026年3月22日から26日にかけて開催された「Fukuoka Flower Show 2026」の関連ライブイベント「Flow+er」に，弾き語りで出演いたしました。照山紅葉名義の楽曲を含む，計５曲を演奏しました。久しぶりの弾き語りライブで不慣れな場面もありましたが，自分らしく演奏できたと思います。また機会があれば，ぜひ演奏したいです。
+                    </p>
+                    <p>
+                      <a href="https://fukuokaflowershow.com/" rel="noopener noreferrer" target="_blank">
+                        Fukuoka Flower Show
+                      </a>
+                      <br/>
+                      <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">
+                        島瑠翔さん
+                      </a>
+                      <br/>
+                      <a href="https://www.youtube.com/@otototomo_2" rel="noopener noreferrer" target="_blank">
+                        照山紅葉
+                      </a>
+                    </p>
                   </div>
         `
       },
@@ -409,8 +431,30 @@ window.WORKS_DATA["event"] = {
         "title": "Live event \"Flow+er\" (performer)",
         "sub": "Plaza in front of the Greenhouse, Fukuoka Botanical Garden",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Flow+er flyer" class="is-portrait" src="images/flow%2Ber.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Organizing: <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">SHIMA Ryuto</a></p>
+                        <p>Vocal, Guitar: HAYASHI Tomohiro</p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      I performed as a singer-songwriter, singing with my own guitar, at <cite>Flow+er</cite>, a live event held in connection with <cite>Fukuoka Flower Show 2026</cite>, which took place from March 22 to 26, 2026. I played five songs in total, including some released under the name TERUYAMA Momiji. It was my first solo acoustic show in a while, and although there were some moments where I felt a little out of practice, I think I was able to play in my own way. I would love to perform again if the chance comes.
+                    </p>
+                    <p>
+                      <a href="https://fukuokaflowershow.com/" rel="noopener noreferrer" target="_blank">
+                        Fukuoka Flower Show
+                      </a>
+                      <br/>
+                      <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">
+                        SHIMA Ryuto
+                      </a>
+                      <br/>
+                      <a href="https://www.youtube.com/@otototomo_2" rel="noopener noreferrer" target="_blank">
+                        TERUYAMA Momiji
+                      </a>
+                    </p>
                   </div>
         `
       },
