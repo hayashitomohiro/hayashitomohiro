@@ -147,7 +147,6 @@ window.WORKS_DATA["event"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Organizing／<a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">島瑠翔</a></p>
-                        <p>Vocal, Guitar／林朋紘</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -436,7 +435,6 @@ window.WORKS_DATA["event"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Organizing: <a href="https://ryutoshima.github.io/portfolio/" rel="noopener noreferrer" target="_blank">SHIMA Ryuto</a></p>
-                        <p>Vocal, Guitar: HAYASHI Tomohiro</p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
