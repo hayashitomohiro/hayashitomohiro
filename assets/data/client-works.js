@@ -267,6 +267,9 @@ window.WORKS_DATA["client-works"] = {
         "title": "ミュージカル「裂田溝～千年のときを超えて～」楽曲提供",
         "sub": "e－スタ演劇プロジェクト",
         "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="「裂田溝～千年のときを超えて～」のフライヤー" class="is-portrait" src="images/sakutanounade_flyer.jpg"/>
+                  </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
                       福岡県那珂川市・ミリカローデン那珂川のグランドオープン記念事業として上演された，古代に造られた用水路「裂田溝」を題材とするミュージカル「裂田溝～千年のときを超えて～」の楽曲制作を担当しました。
@@ -741,6 +744,9 @@ window.WORKS_DATA["client-works"] = {
         "title": "Music for the musical \"Sakuta-no-Unade: Beyond a Thousand Years\"",
         "sub": "e-Studio Theater Project",
         "bodyHtml": `
+          <div class="cwd-gallery">
+                    <img alt="Flyer for Sakuta-no-Unade: Beyond a Thousand Years" class="is-portrait" src="images/sakutanounade_flyer.jpg"/>
+                  </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
                       I composed the music for the musical <cite>Sakuta-no-Unade: Beyond a Thousand Years</cite>, staged as part of the grand opening celebrations of Mirika Roden Nakagawa in Nakagawa City, Fukuoka Prefecture. The musical takes as its subject Sakuta-no-Unade, an irrigation canal built in ancient times.
