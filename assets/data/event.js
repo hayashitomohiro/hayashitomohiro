@@ -28,7 +28,7 @@ window.WORKS_DATA["event"] = {
         "sub": "九州大学大橋キャンパス フライパン広場",
         "bodyHtml": `
           <div class="cwd-video-wrap">
-                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/PjMIpw7gCd0" title="YouTube video player"></iframe>
+                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Gk1UpBmCLps" title="YouTube video player"></iframe>
                       </div>
           <div class="cwd-credits">
                         <p>企画・出演／<a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">上手勇輝</a>，林朋紘，<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
@@ -269,7 +269,7 @@ window.WORKS_DATA["event"] = {
         "sub": "Frying Pan Plaza, Kyushu University Ohashi Campus",
         "bodyHtml": `
           <div class="cwd-video-wrap">
-                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/PjMIpw7gCd0" title="YouTube video player"></iframe>
+                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Gk1UpBmCLps" title="YouTube video player"></iframe>
                       </div>
           <div class="cwd-credits">
                         <p>Organizing, Performance: <a href="https://www.instagram.com/kmt.yu_ki/" rel="noopener noreferrer" target="_blank">KAMITE Yuki</a>, HAYASHI Tomohiro, <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
