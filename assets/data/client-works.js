@@ -16,7 +16,8 @@ window.WORKS_DATA["client-works"] = {
                     <img alt="「ozm_sis vol.4」のフライヤー" class="is-portrait" src="images/ozm4_flyer.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Photographers／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
+                        <p>Organizing／<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -218,7 +219,7 @@ window.WORKS_DATA["client-works"] = {
         "sub": "茶飯事",
         "bodyHtml": `
           <div class="cwd-gallery">
-                    <img alt="「あとがき」のフライヤー" class="is-portrait" src="images/atogaki-fryer.jpg"/>
+                    <img alt="「あとがき」のフライヤー" class="is-portrait" src="images/atogaki_flyer.jpg"/>
                   </div>
           <div class="cwd-credits">
                         <p>Photographs, Words／<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
@@ -335,7 +336,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Organizing／<a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">山元汰央</a></p>
-                        <p>Photographers／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a>，<a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">Megumi Hachiwaka</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -364,8 +365,25 @@ window.WORKS_DATA["client-works"] = {
         "title": "芸工祭テント企画「大橋写真館」撮影",
         "sub": "何かしらの写真館",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
+          <div class="cwd-gallery">
+                    <img alt="「大橋写真館」のポスター" class="is-portrait" src="images/ohashi_shashinkan.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer／林朋紘，<a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶</a></p>
+                        <p>Design／<a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      九州大学芸術工学部の学園祭「芸工祭」の出店企画として，松田百叶さん，山﨑涼光さんとともに「大橋写真館」という屋号で，来場者の写真をその場で撮影・レタッチ・印刷して手渡す企画を行いました。２日間で，なんと100名以上の方を撮影することができました。今回のために良いプリンターを導入した甲斐がありました。
+                    </p>
+                    <p>
+                      「何かしらの写真館」は，2025年4月頃に，松田百叶さんと「写真館をやる」という目標のもと結成したユニットです。物件を探したり，イベントのカメラマンをさせてもらったりと模索するなかで，まずは本企画のような気軽な形から始めてもいいのではないかと考え，「大橋写真館」として出店しました。助っ人として山﨑涼光さんをお誘いしたところ，上のような素敵なロゴとポスターを制作していただきました。これをきっかけに３人は意気投合し，交流を続けるなかで，山﨑さんをメンバーに迎えて，展示や企画に取り組む３人組〈茶飯事〉として再出発することになりました。もちろん，「写真館をやる」という目標がなくなったわけではありません。より広く，自分たちの興味・関心に従って，変幻自在に活動していくことを大切にしています。
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">松田百叶さん</a><br/>
+                      <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">山﨑涼光さん</a><br/>
+                      <a href="https://www.instagram.com/daily_sahanji/" rel="noopener noreferrer" target="_blank">茶飯事（旧「何かしらの写真館」）</a>
+                    </p>
                   </div>
         `
       },
@@ -545,7 +563,8 @@ window.WORKS_DATA["client-works"] = {
                     <img alt="Flyer for ozm_sis vol.4" class="is-portrait" src="images/ozm4_flyer.jpg"/>
                   </div>
           <div class="cwd-credits">
-                        <p>Photographers: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
+                        <p>Organizing: <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -746,7 +765,7 @@ window.WORKS_DATA["client-works"] = {
         "sub": "Sahanji",
         "bodyHtml": `
           <div class="cwd-gallery">
-                    <img alt="Flyer for Afterwords" class="is-portrait" src="images/atogaki-fryer.jpg"/>
+                    <img alt="Flyer for Afterwords" class="is-portrait" src="images/atogaki_flyer.jpg"/>
                   </div>
           <div class="cwd-credits">
                         <p>Photographs, Words: <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
@@ -863,7 +882,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-credits">
                         <p>Organizing: <a href="https://www.instagram.com/tao_yamamoto/" rel="noopener noreferrer" target="_blank">YAMAMOTO Tao</a></p>
-                        <p>Photographers: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a>, <a href="https://www.instagram.com/ai.beebee/" rel="noopener noreferrer" target="_blank">HACHIWAKA Megumi</a></p>
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
@@ -892,8 +911,25 @@ window.WORKS_DATA["client-works"] = {
         "title": "Photography for the tent project \"Ohashi Photo Studio\" at the Geiko Festival",
         "sub": "Something Photo Studio",
         "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
+          <div class="cwd-gallery">
+                    <img alt="Poster for Ohashi Photo Studio" class="is-portrait" src="images/ohashi_shashinkan.jpg"/>
+                  </div>
+          <div class="cwd-credits">
+                        <p>Photographer: HAYASHI Tomohiro, <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a></p>
+                        <p>Design: <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a></p>
+                      </div>
+          <div class="cwd-description cwd-description--justify">
+                    <p>
+                      For a stall at the Geiko Festival, the school festival of the School of Design, Kyushu University, MATSUDA Momoka, YAMASAKI Suzumitsu, and I ran a project under the name "Ohashi Photo Studio," photographing visitors and then retouching, printing, and handing them their photos on the spot. Over the two days, we were able to photograph more than 100 people. It was well worth getting a good printer for the occasion.
+                    </p>
+                    <p>
+                      "Something Photo Studio" is a unit I formed with MATSUDA Momoka around April 2025, with the goal of someday running a photo studio. While exploring different paths, such as looking for a space and working as photographers at events, we thought it might be fine to start with something lighter like this project, and so we set up shop as Ohashi Photo Studio. When we invited YAMASAKI Suzumitsu to help out, Yamasaki created the wonderful logo and poster shown above. This brought the three of us together, and as we kept in touch, we welcomed Yamasaki as a member and made a fresh start as Sahanji, a three-person collective working on exhibitions and projects. Of course, we have not given up on the goal of running a photo studio. We value working more broadly, freely, and flexibly, following our own interests.
+                    </p>
+                    <p>
+                      <a href="https://momokan5dce1.myportfolio.com/" rel="noopener noreferrer" target="_blank">MATSUDA Momoka</a><br/>
+                      <a href="https://suzumi-designs.com/" rel="noopener noreferrer" target="_blank">YAMASAKI Suzumitsu</a><br/>
+                      <a href="https://www.instagram.com/daily_sahanji/" rel="noopener noreferrer" target="_blank">Sahanji (formerly Something Photo Studio)</a>
+                    </p>
                   </div>
         `
       },
