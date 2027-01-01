@@ -17,6 +17,16 @@ window.WORKS_DATA["event"] = {
                     <img alt="上映の様子 2" class="is-wide" src="images/261221freq-02.jpg"/>
                     <img alt="上映の様子 3" class="is-wide" src="images/261221freq-03.jpg"/>
                     <img alt="上映の様子 4" class="is-wide" src="images/261221freq-04.jpg"/>
+                    <img alt="上映の様子 5" class="is-wide" src="images/261221freq-05.jpg"/>
+                    <img alt="上映の様子 6" class="is-wide" src="images/261221freq-06.jpg"/>
+                    <img alt="上映の様子 7" class="is-wide" src="images/261221freq-07.jpg"/>
+                    <img alt="上映の様子 8" class="is-wide" src="images/261221freq-08.jpg"/>
+                    <img alt="上映の様子 9" class="is-wide" src="images/261221freq-09.jpg"/>
+                    <img alt="上映の様子 10" class="is-wide" src="images/261221freq-10.jpg"/>
+                    <img alt="上映の様子 11" class="is-wide" src="images/261221freq-11.jpg"/>
+                    <img alt="上映の様子 12" class="is-wide" src="images/261221freq-12.jpg"/>
+                    <img alt="上映の様子 13" class="is-wide" src="images/261221freq-13.jpg"/>
+                    <img alt="上映の様子 14" class="is-wide" src="images/261221freq-14.jpg"/>
                   </div>
           <div class="cwd-credits">
                         <p>Director, Cinematographer, Editor／林朋紘</p>
@@ -355,6 +365,16 @@ window.WORKS_DATA["event"] = {
                     <img alt="View of the screening 2" class="is-wide" src="images/261221freq-02.jpg"/>
                     <img alt="View of the screening 3" class="is-wide" src="images/261221freq-03.jpg"/>
                     <img alt="View of the screening 4" class="is-wide" src="images/261221freq-04.jpg"/>
+                    <img alt="View of the screening 5" class="is-wide" src="images/261221freq-05.jpg"/>
+                    <img alt="View of the screening 6" class="is-wide" src="images/261221freq-06.jpg"/>
+                    <img alt="View of the screening 7" class="is-wide" src="images/261221freq-07.jpg"/>
+                    <img alt="View of the screening 8" class="is-wide" src="images/261221freq-08.jpg"/>
+                    <img alt="View of the screening 9" class="is-wide" src="images/261221freq-09.jpg"/>
+                    <img alt="View of the screening 10" class="is-wide" src="images/261221freq-10.jpg"/>
+                    <img alt="View of the screening 11" class="is-wide" src="images/261221freq-11.jpg"/>
+                    <img alt="View of the screening 12" class="is-wide" src="images/261221freq-12.jpg"/>
+                    <img alt="View of the screening 13" class="is-wide" src="images/261221freq-13.jpg"/>
+                    <img alt="View of the screening 14" class="is-wide" src="images/261221freq-14.jpg"/>
                   </div>
           <div class="cwd-credits">
                         <p>Director, Cinematographer, Editor: HAYASHI Tomohiro</p>
