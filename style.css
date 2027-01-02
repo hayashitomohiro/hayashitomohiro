@@ -79,7 +79,7 @@ li {
 
 .site-name {
   display: inline-block;
-  font-size: var(--name-size);
+  font-size: calc(var(--name-size) * 0.88);
   font-weight: 400;
   letter-spacing: 0.03em;
   color: #2a322e;
