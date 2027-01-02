@@ -378,34 +378,6 @@ window.WORKS_DATA['music'] = {
             "listNote": ""
           },
           {
-            "id": "menou-cover",
-            "listDate": "2024.8.15",
-            "listTitle": "めのう／NUUAMM",
-            "pageTitle": "めのう／NUUAMM（cover）",
-            "date": "2024.8.15",
-            "title": "めのう／NUUAMM（cover）",
-            "sub": null,
-            "bodyHtml": `
-              <div class="cwd-video-wrap">
-                        <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/6Jv6xKaRCJo?si=0SBIRiCZnLsFxT8E" title="YouTube video player"></iframe>
-                      </div>
-              <div class="cwd-credits">
-                        <p>
-                          Original／<a href="https://www.youtube.com/watch?v=BSnGZY85seo" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=BSnGZY85seo
-                          </a>
-                        </p>
-                        <p>Guitar，Video／照山紅葉</p>
-                        <p>Vocal／ももね，照山紅葉</p>
-                      </div>
-              <div class="cwd-description">
-                        <p>
-                          終戦の日の記念として。
-                        </p>
-                      </div>
-            `,
-            "listNote": "cover"
-          },
-          {
             "id": "echo",
             "listDate": "2024.7.23",
             "listTitle": "エコー",
@@ -1244,29 +1216,6 @@ window.WORKS_DATA['music'] = {
                 <p>Listen, the bells are ringing<br/>Softly I make a wish on the star at the treetop</p>
                 <p>We can't go back now, I close my eyes<br/>Softly I blow out the candle of prayer</p>
                 <p>Even when I look back on this night<br/>the magic of the bubbles just keeps on bursting</p>
-              </div>
-            `
-          },
-          {
-            "id": "menou-cover",
-            "listDate": "2024.8.15",
-            "listTitle": "Menou／NUUAMM",
-            "listNote": "cover",
-            "pageTitle": "Menou／NUUAMM (cover)",
-            "date": "2024.8.15",
-            "title": "Menou／NUUAMM (cover)",
-            "sub": null,
-            "bodyHtml": `
-              <div class="cwd-video-wrap">
-                <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/6Jv6xKaRCJo?si=0SBIRiCZnLsFxT8E" title="YouTube video player"></iframe>
-              </div>
-              <div class="cwd-credits">
-                <p>Original: <a href="https://www.youtube.com/watch?v=BSnGZY85seo" rel="noopener noreferrer" target="_blank">https://www.youtube.com/watch?v=BSnGZY85seo</a></p>
-                <p>Guitar, Video: TERUYAMA Momiji</p>
-                <p>Vocal: Momone, TERUYAMA Momiji</p>
-              </div>
-              <div class="cwd-description">
-                <p>In commemoration of the anniversary of the end of the war (August 15).</p>
               </div>
             `
           },
