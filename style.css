@@ -504,7 +504,7 @@ html[lang="en"] .profile-bio p:first-child {
 
   .cv-date {
     flex: none;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 
@@ -646,14 +646,14 @@ html[lang="en"] .profile-bio p:first-child {
 
   .cw-date {
     flex: none;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 
   .cw-client {
     flex: none;
     text-align: left;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 }
@@ -857,14 +857,14 @@ html[lang="en"] .profile-bio p:first-child {
 
   .ex-date {
     flex: none;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 
   .ex-location {
     flex: none;
     text-align: left;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 }
@@ -967,14 +967,14 @@ html[lang="en"] .profile-bio p:first-child {
 
   .pf-date {
     flex: none;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 
   .pf-location {
     flex: none;
     text-align: left;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 }
@@ -1177,13 +1177,13 @@ html[lang="en"] .mu-section-text {
   .mu-note {
     flex: none;
     text-align: left;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 
   .mu-date {
     flex: none;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     opacity: 0.7;
   }
 }
