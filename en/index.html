@@ -91,24 +91,30 @@
   img.src = list[0];
   if (list.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-  // 先に読み込んでおき，読み込み済みの写真だけに切り替える（ちらつき防止）
-  var ready = {};
-  list.forEach(function (src) {
+  // 次に表示する数枚だけを先に読み込んでおき，読み込み済みの写真だけに切り替える
+  // （全部を一度に読み込まないので，写真が多くてもページが重くならない）
+  var AHEAD = 3, ready = {}, asked = {}, idx = 0, timer = null;
+  function preload(n) {
+    var src = list[n % list.length];
+    if (asked[src]) return;
+    asked[src] = true;
     var p = new Image();
     p.onload = function () { ready[src] = true; };
     p.src = src;
-  });
-
-  var idx = 0, timer = null;
+  }
+  function preloadAhead() { for (var k = 1; k <= AHEAD; k++) preload(idx + k); }
   function next() {
-    for (var k = 1; k <= list.length; k++) {
-      var n = (idx + k) % list.length;
-      if (ready[list[n]]) { idx = n; img.src = list[n]; return; }
-    }
+    var n = (idx + 1) % list.length;
+    if (!ready[list[n]]) { preloadAhead(); return; } // まだ読み込み中なら，今の写真のまま待つ
+    idx = n;
+    img.src = list[idx];
+    preloadAhead();
   }
   function start() { if (!timer) timer = setInterval(next, 1500); }
   function stop() { clearInterval(timer); timer = null; }
   document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
+  ready[list[0]] = true;
+  preloadAhead();
   start();
 })();
 </script>
