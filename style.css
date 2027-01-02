@@ -79,7 +79,7 @@ li {
 
 .site-name {
   display: inline-block;
-  font-size: calc(var(--name-size) * 0.88);
+  font-size: var(--name-size);
   font-weight: 400;
   letter-spacing: 0.03em;
   color: #2a322e;
@@ -252,6 +252,16 @@ li {
 
   .main-nav {
     margin-top: 24px;
+  }
+
+  /* スマホだけ名前とメニューを少し小さく */
+  .site-name {
+    font-size: calc(var(--name-size) * 0.88);
+  }
+
+  .greeting,
+  .nav-list a {
+    font-size: calc(var(--name-size) * 0.72);
   }
 
   .social-links {
