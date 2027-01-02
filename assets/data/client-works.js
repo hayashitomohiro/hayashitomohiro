@@ -609,66 +609,6 @@ window.WORKS_DATA["client-works"] = {
                   </div>
         `
       },
-      {
-        "id": "cba-project-2024-hon",
-        "listDate": "2024.11.3",
-        "listTitle": "CBA Project 24 本公演",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 24 本公演",
-        "date": "2024.11.3",
-        "title": "CBA Project 24 本公演",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2024-shinkan",
-        "listDate": "2024.6.8",
-        "listTitle": "CBA Project 24 新歓公演",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 24 新歓公演",
-        "date": "2024.6.8",
-        "title": "CBA Project 24 新歓公演",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2023-hon",
-        "listDate": "2023.11.5",
-        "listTitle": "CBA Project23 本公演",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project23 本公演",
-        "date": "2023.11.5",
-        "title": "CBA Project23 本公演",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2023-shinkan",
-        "listDate": "2023.5.12",
-        "listTitle": "CBA Project23 新歓公演",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project23 新歓公演",
-        "date": "2023.5.12",
-        "title": "CBA Project23 新歓公演",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>準備中です。</p>
-                  </div>
-        `
-      }
     ]
   },
   "en": {
@@ -1280,66 +1220,6 @@ window.WORKS_DATA["client-works"] = {
                   </div>
         `
       },
-      {
-        "id": "cba-project-2024-hon",
-        "listDate": "2024.11.3",
-        "listTitle": "CBA Project 24 Main Performance",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 24 Main Performance",
-        "date": "2024.11.3",
-        "title": "CBA Project 24 Main Performance",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2024-shinkan",
-        "listDate": "2024.6.8",
-        "listTitle": "CBA Project 24 Welcome Performance",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 24 Welcome Performance",
-        "date": "2024.6.8",
-        "title": "CBA Project 24 Welcome Performance",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2023-hon",
-        "listDate": "2023.11.5",
-        "listTitle": "CBA Project 23 Main Performance",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 23 Main Performance",
-        "date": "2023.11.5",
-        "title": "CBA Project 23 Main Performance",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
-                  </div>
-        `
-      },
-      {
-        "id": "cba-project-2023-shinkan",
-        "listDate": "2023.5.12",
-        "listTitle": "CBA Project 23 Welcome Performance",
-        "listSub": "CBA Project",
-        "pageTitle": "CBA Project 23 Welcome Performance",
-        "date": "2023.5.12",
-        "title": "CBA Project 23 Welcome Performance",
-        "sub": "CBA Project",
-        "bodyHtml": `
-          <div class="cwd-placeholder">
-                    <p>Coming soon.</p>
-                  </div>
-        `
-      }
     ]
   }
 };
