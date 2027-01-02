@@ -1557,18 +1557,6 @@ body {
     top: var(--nav-top);
     margin-top: 0;
   }
-
-  /* 本文の書き出しもメニューの高さにそろえる */
-  .profile-main,
-  .cv-main,
-  .cw-main,
-  .cwd-main,
-  .ex-main,
-  .pf-main,
-  .ct-main,
-  .mu-main {
-    padding-top: calc(var(--nav-top) + 3px);
-  }
 }
 
 @media (max-width: 1024px) {
