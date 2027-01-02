@@ -157,6 +157,23 @@ li {
   outline-offset: 4px;
 }
 
+/* 今いるページのメニュー項目：文字の後ろに深緑の帯 */
+.greeting.is-current,
+.nav-list a.is-current {
+  background: #2c6848;
+  color: #e2e7dd;
+  padding: 0.12em 0.42em;
+  margin: -0.12em 0 -0.12em -0.42em;
+  align-self: flex-start;
+}
+
+.greeting.is-current:hover,
+.greeting.is-current:focus-visible,
+.nav-list a.is-current:hover,
+.nav-list a.is-current:focus-visible {
+  opacity: 1;
+}
+
 .social-links {
   position: relative;
   z-index: 2;

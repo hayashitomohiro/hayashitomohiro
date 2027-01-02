@@ -87,7 +87,25 @@ function rowsHtml(lang, cat, works) {
 }
 
 // ---- 書き出し ----
+// 今いるページのメニュー項目に印を付ける（cv は「こんにちは」の中のページとして扱う）
+const NAV_SECTIONS = ["hello", "exhibition", "event", "music", "client-works", "contact"];
+function markCurrentNav(rel, html) {
+  const en = rel.startsWith("en/");
+  let sec = (en ? rel.slice(3) : rel).split("/")[0].replace(/\.html$/, "");
+  if (sec === "cv") sec = "hello";
+  if (!NAV_SECTIONS.includes(sec)) return html;
+  const href = (en ? "/en/" : "/") + sec + "/";
+  const isTop = new RegExp("^(en/)?" + (rel.includes("cv") ? "cv" : sec) + "(\\.html|/index\\.html)$").test(rel) && !rel.includes("cv");
+  return html.replace(/<nav class="main-nav">[\s\S]*?<\/nav>/, nav =>
+    nav.replace(new RegExp('<a\\b([^>]*)href="' + href + '"([^>]*)>'), (m, a, b) => {
+      let attrs = a + 'href="' + href + '"' + b;
+      attrs = /class="/.test(attrs) ? attrs.replace(/class="([^"]*)"/, 'class="$1 is-current"') : attrs + ' class="is-current"';
+      return "<a" + attrs + (isTop ? ' aria-current="page"' : "") + ">";
+    }));
+}
+
 function write(rel, html) {
+  if (html.includes('<nav class="main-nav">')) html = markCurrentNav(rel, html);
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
