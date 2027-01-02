@@ -133,11 +133,11 @@ window.WORKS_DATA["exhibition"] = {
     "works": [
       {
         "id": "dissolving-dimensions",
-        "listDate": "2025.10.11－11.9",
+        "listDate": "2025.10.11–11.9",
         "listTitle": "Two-person exhibition \"Dissolving Dimensions\"",
         "listSub": "Absolute Space for the Arts,<br/>Tainan, Taiwan",
         "pageTitle": "Two-person exhibition 'Dissolving Dimensions'",
-        "date": "2025.10.11－11.9",
+        "date": "2025.10.11–11.9",
         "title": "Two-person exhibition \"Dissolving Dimensions\"",
         "sub": "Absolute Space for the Arts, Tainan, Taiwan",
         "bodyHtml": `
@@ -172,11 +172,11 @@ window.WORKS_DATA["exhibition"] = {
       },
       {
         "id": "beyond_the_window",
-        "listDate": "2025.9.30－10.26",
+        "listDate": "2025.9.30–10.26",
         "listTitle": "Photo exhibition \"Beyond the Window\"",
         "listSub": "Fukuoka Higashi Library",
         "pageTitle": "Photo exhibition 'Beyond the Window'",
-        "date": "2025.9.30－10.26",
+        "date": "2025.9.30–10.26",
         "title": "Photo exhibition \"Beyond the Window\"",
         "sub": "Fukuoka Higashi Library",
         "bodyHtml": `
@@ -209,11 +209,11 @@ window.WORKS_DATA["exhibition"] = {
       },
       {
         "id": "refractive-mediums",
-        "listDate": "2025.6.23－6.26",
+        "listDate": "2025.6.23–6.26",
         "listTitle": "Group exhibition \"refractive mediums\"",
         "listSub": "Studio 6, Multi Purpose Building,<br/>Kyushu University Ohashi Campus",
         "pageTitle": "Group exhibition 'refractive mediums'",
-        "date": "2025.6.23－6.26",
+        "date": "2025.6.23–6.26",
         "title": "Group exhibition \"refractive mediums\"",
         "sub": "Studio 6, Multi Purpose Building, Kyushu University Ohashi Campus",
         "bodyHtml": `
@@ -229,11 +229,11 @@ window.WORKS_DATA["exhibition"] = {
       },
       {
         "id": "field-recording-practice",
-        "listDate": "2025.5.12－5.16",
+        "listDate": "2025.5.12–5.16",
         "listTitle": "Solo exhibition \"Field Recording and Its Practice\"",
         "listSub": "Visual & Audio Lounge, Design Library,<br/>Kyushu University Ohashi Campus",
         "pageTitle": "Solo exhibition 'Field Recording and Its Practice'",
-        "date": "2025.5.12－5.16",
+        "date": "2025.5.12–5.16",
         "title": "Solo exhibition \"Field Recording and Its Practice\"",
         "sub": "Visual & Audio Lounge, Design Library,Kyushu University Ohashi Campus",
         "bodyHtml": `

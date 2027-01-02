@@ -79,6 +79,8 @@ li {
 
 .site-name {
   display: inline-block;
+  /* 名前は日本語・英字とも日本語の書体でそろえる */
+  font-family: "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "ヒラギノ角ゴシック", "メイリオ", Meiryo, Osaka, sans-serif;
   font-size: var(--name-size);
   font-weight: 400;
   letter-spacing: 0.03em;
@@ -1121,7 +1123,7 @@ span.mu-row:hover {
 }
 
 .mu-section-title {
-  font-size: 1rem;
+  font-size: var(--name-size);
   font-weight: 400;
   letter-spacing: 0.03em;
   margin-bottom: 24px;
@@ -1535,5 +1537,12 @@ html[lang="en"] .cwd-description--justify p {
   .cwd-lyrics p,
   .cwd-placeholder p {
     font-size: 0.8rem;
+  }
+}
+
+/* スマホでは音楽ページの見出しも名前と同じ大きさに */
+@media (max-width: 640px) {
+  .mu-section-title {
+    font-size: calc(var(--name-size) * 0.88);
   }
 }

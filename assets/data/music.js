@@ -1106,11 +1106,11 @@ window.WORKS_DATA['music'] = {
           },
           {
             "id": "mosh-ikizuku",
-            "listDate": "2025.3.17－23",
+            "listDate": "2025.3.17–23",
             "listTitle": "Ikizuku",
             "listNote": "client work",
             "pageTitle": "Ikizuku",
-            "date": "2025.3.17－23",
+            "date": "2025.3.17–23",
             "title": "Ikizuku",
             "sub": null,
             "bodyHtml": `

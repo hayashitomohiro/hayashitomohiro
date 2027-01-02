@@ -648,7 +648,7 @@ window.WORKS_DATA["client-works"] = {
       },
       {
         "id": "miyaguchi-transducting",
-        "listDate": "2026.12.2－4",
+        "listDate": "2026.12.2–4",
         "listTitle": "Photography for MIYAGUCHI Tetsuya's solo exhibition <cite>Transducting voice across species</cite>",
         "listSub": "MIYAGUCHI Tetsuya",
         "pageTitle": "Photography for MIYAGUCHI Tetsuya's solo exhibition 'Transducting voice across species'",
@@ -895,11 +895,11 @@ window.WORKS_DATA["client-works"] = {
       },
       {
         "id": "matsuda-momoka-atogaki",
-        "listDate": "2026.5.19－24",
+        "listDate": "2026.5.19–24",
         "listTitle": "Direction for MATSUDA Momoka's solo exhibition \"Afterwords\"",
         "listSub": "Sahanji",
         "pageTitle": "Direction for MATSUDA Momoka's solo exhibition 'Afterwords'",
-        "date": "2026.5.19－24",
+        "date": "2026.5.19–24",
         "title": "Direction for MATSUDA Momoka's solo exhibition \"Afterwords\"",
         "sub": "Sahanji",
         "bodyHtml": `
@@ -1042,11 +1042,11 @@ window.WORKS_DATA["client-works"] = {
       },
       {
         "id": "oohashi-shashinkan",
-        "listDate": "2025.11.1－2",
+        "listDate": "2025.11.1–2",
         "listTitle": "Photography for the tent project Ohashi Photo Studio at the Geiko Festival",
         "listSub": "Something Photo Studio",
         "pageTitle": "Photography for the tent project 'Ohashi Photo Studio' at the Geiko Festival",
-        "date": "2025.11.1－2",
+        "date": "2025.11.1–2",
         "title": "Photography for the tent project \"Ohashi Photo Studio\" at the Geiko Festival",
         "sub": "Something Photo Studio",
         "bodyHtml": `
