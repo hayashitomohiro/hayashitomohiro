@@ -11,20 +11,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
+<body class="home">
   <div class="lang-switch">
     <span class="lang-current">JP</span>
     <span class="lang-sep">/</span>
     <a href="en/index.html">EN</a>
   </div>
-
-  <div class="hero" style="background-image: url('images/home.jpg');">
-
+  <div class="home-page">
     <header class="site-header">
       <a href="index.html" class="site-name">林朋紘｜HAYASHI Tomohiro</a>
     </header>
-
     <nav class="main-nav">
       <a href="hello.html" class="greeting">こんにちは</a>
       <ul class="nav-list">
@@ -36,28 +32,64 @@
       </ul>
     </nav>
 
-    <div class="social-links">
-      <a href="https://instagram.com/otototomo_ni" target="_blank" rel="noopener" class="social-link" aria-label="Instagram: otototomo_ni">
-        <span class="social-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- ホームの写真：images/home/ の中の写真がランダムな順番で1.5秒ごとに切り替わる（build.js が一覧を書き込む） -->
+    <div class="home-photo">
+      <img id="home-photo-img" src="images/home.jpg" alt="" data-photos="[]">
+    </div>
+
+    <footer class="home-foot">
+      <div class="home-social">
+        <a href="https://instagram.com/otototomo_ni" target="_blank" rel="noopener" class="social-link" aria-label="Instagram: otototomo_ni">
+          <svg class="home-icon home-icon--ig" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <rect x="2.5" y="2.5" width="19" height="19" rx="4" stroke="#2a322e" stroke-width="1.8"/>
             <circle cx="12" cy="12" r="4.6" stroke="#2a322e" stroke-width="1.8"/>
             <circle cx="17.3" cy="6.7" r="1.15" fill="#2a322e"/>
           </svg>
-        </span>
-      </a>
-      <a href="https://x.com/otototomo_ni" target="_blank" rel="noopener" class="social-link" aria-label="X: otototomo_ni">
-        <span class="social-icon">
-          <svg width="16" height="16" viewBox="0 0 1200 1227" fill="none" xmlns="http://www.w3.org/2000/svg">
+        </a>
+        <a href="https://x.com/otototomo_ni" target="_blank" rel="noopener" class="social-link" aria-label="X: otototomo_ni">
+          <svg class="home-icon home-icon--x" width="16" height="16" viewBox="0 0 1200 1227" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z" fill="#2a322e"/>
           </svg>
-        </span>
-      </a>
-    </div>
-
+        </a>
+      </div>
+      <div class="copyright">© 2027 HAYASHI Tomohiro.</div>
+    </footer>
   </div>
 
-<div class="copyright">© 2027 HAYASHI Tomohiro.</div>
+<script>
+(function () {
+  var img = document.getElementById("home-photo-img");
+  var list = [];
+  try { list = JSON.parse(img.getAttribute("data-photos") || "[]"); } catch (e) {}
+  if (!list.length) return;
 
+  // 開くたびに順番をシャッフル
+  for (var i = list.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t;
+  }
+  img.src = list[0];
+  if (list.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  // 先に読み込んでおき，読み込み済みの写真だけに切り替える（ちらつき防止）
+  var ready = {};
+  list.forEach(function (src) {
+    var p = new Image();
+    p.onload = function () { ready[src] = true; };
+    p.src = src;
+  });
+
+  var idx = 0, timer = null;
+  function next() {
+    for (var k = 1; k <= list.length; k++) {
+      var n = (idx + k) % list.length;
+      if (ready[list[n]]) { idx = n; img.src = list[n]; return; }
+    }
+  }
+  function start() { if (!timer) timer = setInterval(next, 1500); }
+  function stop() { clearInterval(timer); timer = null; }
+  document.addEventListener("visibilitychange", function () { document.hidden ? stop() : start(); });
+  start();
+})();
+</script>
 </body>
 </html>

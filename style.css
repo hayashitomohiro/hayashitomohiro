@@ -1199,7 +1199,7 @@ html[lang="en"] .mu-section-text {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.78rem;
+  font-size: 11px;
   line-height: 1;
   letter-spacing: 0.05em;
 }
@@ -1250,6 +1250,7 @@ body:has(.hero) .lang-switch span {
   .lang-switch {
     top: 32px;
     right: 20px;
+    font-size: 10px;
   }
 
   body:has(.hero) .lang-switch,
@@ -1268,7 +1269,7 @@ body:has(.hero) .lang-switch span {
   margin-top: auto;
   padding: 24px 20px 16px;
   text-align: right;
-  font-size: 0.65rem;
+  font-size: 9.5px;
   letter-spacing: 0.03em;
   color: #2a322e;
   opacity: 0.4;
@@ -1535,5 +1536,165 @@ html[lang="en"] .cwd-description--justify p {
   .cwd-lyrics p,
   .cwd-placeholder p {
     font-size: 0.8rem;
+  }
+}
+
+/* ============================================
+   Home（トップページ）
+   PC：メニューは縦，写真は右寄せ（上端をメニューにそろえる）
+   タブレット：メニューは横，写真は中央
+   スマホ：メニューは横一列，写真は名前の下
+   写真は3:2に切り抜いて，1.5秒ごとにパッと切り替わる
+============================================ */
+.home-page {
+  position: relative;
+  flex: 1;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.home-photo {
+  position: absolute;
+  aspect-ratio: 3 / 2;
+  background: rgba(42, 50, 46, 0.06);
+}
+
+.home-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 左下のアイコンと右下のコピーライト：アイコンの下端を文字のベースラインにそろえる */
+.home-foot {
+  position: absolute;
+  left: var(--side-pad);
+  right: 32px;
+  bottom: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.home-social {
+  display: flex;
+  align-items: baseline;
+  gap: 26px;
+}
+
+.home-social .social-link {
+  line-height: 1;
+}
+
+.home-icon {
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+/* インスタのアイコンは枠の内側に余白があるので，見た目でそろうよう少し下げる */
+.home-icon--ig {
+  transform: translateY(1.4px);
+}
+
+.home .copyright {
+  position: static;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+/* ---- PC ---- */
+@media (min-width: 1025px) {
+  .home {
+    --photo-w: min(560px, 44vw);
+  }
+
+  .home-photo {
+    right: 32px;
+    top: 50%;
+    width: var(--photo-w);
+    transform: translateY(-50%);
+  }
+
+  /* メニューの上端（「こんにちは」の文字の上）を写真の上端にそろえる */
+  .home .main-nav {
+    position: absolute;
+    left: 0;
+    top: max(calc(50% - var(--photo-w) / 3 - 3px), 140px);
+    margin-top: 0;
+  }
+}
+
+/* ---- タブレット ---- */
+@media (max-width: 1024px) {
+  .home .main-nav {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 30px;
+    margin-top: 20px;
+  }
+
+  .home .nav-list {
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .home .greeting,
+  .home .nav-list a {
+    font-size: 13px;
+  }
+
+  .home-photo {
+    left: 50%;
+    top: 50%;
+    width: min(600px, calc(100vw - var(--side-pad) * 2));
+    transform: translate(-50%, -50%);
+  }
+
+  .home-foot {
+    bottom: 44px;
+  }
+}
+
+/* ---- スマホ ---- */
+@media (max-width: 640px) {
+  body.home {
+    --side-pad: 24px;
+  }
+
+  body.home .lang-switch {
+    right: 24px;
+  }
+
+  /* ６項目を画面幅いっぱいに一列で並べる */
+  .home .main-nav {
+    justify-content: space-between;
+    gap: 0;
+    margin-top: 24px;
+    padding-right: 24px;
+  }
+
+  .home .nav-list {
+    display: contents;
+  }
+
+  .home .greeting,
+  .home .nav-list a {
+    font-size: clamp(9.5px, 2.85vw, 11px);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .home-photo {
+    position: static;
+    transform: none;
+    width: min(300px, calc(100vw - var(--side-pad) * 2));
+    margin: 48px 0 0 var(--side-pad);
+  }
+
+  .home-foot {
+    right: 24px;
+    bottom: 36px;
   }
 }

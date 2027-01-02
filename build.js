@@ -86,6 +86,20 @@ function rowsHtml(lang, cat, works) {
     "</a></li>").join("\n");
 }
 
+// ---- ホームの写真（images/home/ の中身をすべて使う。フォルダが無ければ images/home.jpg だけ） ----
+function injectHomePhotos(html) {
+  const dir = path.join(ROOT, "images", "home");
+  const files = fs.existsSync(dir)
+    ? fs.readdirSync(dir).filter((f) => /\.(jpe?g|png|webp|gif)$/i.test(f)).sort()
+    : [];
+  const urls = files.map((f) => withVersion("/images/home/" + encodeURIComponent(f)));
+  if (!urls.length) return html;
+  const json = JSON.stringify(urls).replace(/"/g, "&quot;");
+  return html
+    .replace(/(id="home-photo-img"[^>]*?)src="[^"]*"/, '$1src="' + urls[0] + '"')
+    .replace('data-photos="[]"', 'data-photos="' + json + '"');
+}
+
 // ---- 書き出し ----
 // 今いるページのメニュー項目に印を付ける（cv は「こんにちは」の中のページとして扱う）
 const NAV_SECTIONS = ["hello", "exhibition", "event", "music", "client-works", "contact"];
@@ -137,6 +151,7 @@ for (const rel of pages) {
     // 一覧を描画していたスクリプトはもう不要
     html = html.replace(/<script src="[^"]*assets\/[^"]*"><\/script>/g, "").replace(/<script>\s*render[^<]*<\/script>/g, "");
   }
+  if (/^(en\/)?index\.html$/.test(rel)) html = injectHomePhotos(html);
   write(outPathFor(rel), rewriteLinks(html, rel));
 }
 
