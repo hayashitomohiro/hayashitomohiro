@@ -1759,3 +1759,15 @@ body.home,
     bottom: calc(36px + env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* スマホのこんにちはページ：写真と文章の幅をしぼって，左右の余白を広くとる */
+@media (max-width: 640px) {
+  .profile-main {
+    padding-left: 44px;
+    padding-right: 44px;
+  }
+
+  .profile-content {
+    max-width: 280px;
+  }
+}
