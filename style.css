@@ -13,7 +13,7 @@ html {
 
 body {
   font-family: "Inter", "游ゴシック体", "Yu Gothic", YuGothic, "メイリオ", Meiryo, Osaka, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
-  color: #2b2f33;
+  color: #2a322e;
   background-color: #f4f4f2;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
@@ -82,7 +82,7 @@ li {
   font-size: var(--name-size);
   font-weight: 400;
   letter-spacing: 0.03em;
-  color: #2b2f33;
+  color: #2a322e;
   transition: opacity 0.25s ease;
 }
 
@@ -92,7 +92,7 @@ li {
 }
 
 .site-name:focus-visible {
-  outline: 2px solid #2b2f33;
+  outline: 2px solid #2a322e;
   outline-offset: 4px;
 }
 
@@ -112,7 +112,7 @@ li {
   margin-left: -1px;
   font-size: calc(var(--name-size) * 0.78);
   font-weight: 400;
-  color: #2b2f33;
+  color: #2a322e;
   letter-spacing: 0.03em;
   transition: opacity 0.25s ease;
 }
@@ -123,7 +123,7 @@ li {
 }
 
 .greeting:focus-visible {
-  outline: 2px solid #2b2f33;
+  outline: 2px solid #2a322e;
   outline-offset: 4px;
 }
 
@@ -143,7 +143,7 @@ li {
   font-size: calc(var(--name-size) * 0.78);
   font-weight: 400;
   letter-spacing: 0.03em;
-  color: #2b2f33;
+  color: #2a322e;
   transition: opacity 0.25s ease;
 }
 
@@ -153,7 +153,7 @@ li {
 }
 
 .nav-list a:focus-visible {
-  outline: 2px solid #2b2f33;
+  outline: 2px solid #2a322e;
   outline-offset: 4px;
 }
 
@@ -197,7 +197,7 @@ li {
 }
 
 .social-link:focus-visible {
-  outline: 2px solid #2b2f33;
+  outline: 2px solid #2a322e;
   outline-offset: 4px;
 }
 
@@ -213,7 +213,7 @@ li {
 .social-handle {
   font-size: 0.85rem;
   letter-spacing: 0.03em;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 /* ============================================
@@ -455,7 +455,7 @@ html[lang="en"] .profile-bio p:first-child {
 
 .cv-date {
   flex: 0 0 150px;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .cv-event {
@@ -583,7 +583,7 @@ html[lang="en"] .profile-bio p:first-child {
   display: flex;
   gap: 40px;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(43, 47, 51, 0.12);
+  border-bottom: 1px solid rgba(42, 50, 46, 0.12);
   font-size: 0.85rem;
   line-height: 1.6;
   letter-spacing: 0.02em;
@@ -591,7 +591,7 @@ html[lang="en"] .profile-bio p:first-child {
 }
 
 .cw-list li:first-child .cw-row {
-  border-top: 1px solid rgba(43, 47, 51, 0.12);
+  border-top: 1px solid rgba(42, 50, 46, 0.12);
 }
 
 .cw-row:hover,
@@ -601,7 +601,7 @@ html[lang="en"] .profile-bio p:first-child {
 
 .cw-date {
   flex: 0 0 120px;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .cw-title {
@@ -611,7 +611,7 @@ html[lang="en"] .profile-bio p:first-child {
 .cw-client {
   flex: 0 0 200px;
   text-align: right;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 @media (max-width: 900px) {
@@ -803,7 +803,7 @@ html[lang="en"] .profile-bio p:first-child {
   display: flex;
   gap: 40px;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(43, 47, 51, 0.12);
+  border-bottom: 1px solid rgba(42, 50, 46, 0.12);
   font-size: 0.85rem;
   line-height: 1.6;
   letter-spacing: 0.02em;
@@ -811,7 +811,7 @@ html[lang="en"] .profile-bio p:first-child {
 }
 
 .ex-list li:first-child .ex-row {
-  border-top: 1px solid rgba(43, 47, 51, 0.12);
+  border-top: 1px solid rgba(42, 50, 46, 0.12);
 }
 
 .ex-row:hover,
@@ -821,7 +821,7 @@ html[lang="en"] .profile-bio p:first-child {
 
 .ex-date {
   flex: 0 0 120px;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .ex-title {
@@ -831,7 +831,7 @@ html[lang="en"] .profile-bio p:first-child {
 .ex-location {
   flex: 0 0 260px;
   text-align: right;
-  color: #2b2f33;
+  color: #2a322e;
   word-break: keep-all;
 }
 
@@ -913,7 +913,7 @@ html[lang="en"] .profile-bio p:first-child {
   display: flex;
   gap: 40px;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(43, 47, 51, 0.12);
+  border-bottom: 1px solid rgba(42, 50, 46, 0.12);
   font-size: 0.85rem;
   line-height: 1.6;
   letter-spacing: 0.02em;
@@ -921,7 +921,7 @@ html[lang="en"] .profile-bio p:first-child {
 }
 
 .pf-list li:first-child .pf-row {
-  border-top: 1px solid rgba(43, 47, 51, 0.12);
+  border-top: 1px solid rgba(42, 50, 46, 0.12);
 }
 
 .pf-row:hover,
@@ -931,7 +931,7 @@ html[lang="en"] .profile-bio p:first-child {
 
 .pf-date {
   flex: 0 0 120px;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .pf-title {
@@ -941,7 +941,7 @@ html[lang="en"] .profile-bio p:first-child {
 .pf-location {
   flex: 0 0 260px;
   text-align: right;
-  color: #2b2f33;
+  color: #2a322e;
   word-break: keep-all;
 }
 
@@ -1081,7 +1081,7 @@ html[lang="en"] .profile-bio p:first-child {
   display: flex;
   gap: 40px;
   padding: 12px 0;
-  border-bottom: 1px solid rgba(43, 47, 51, 0.12);
+  border-bottom: 1px solid rgba(42, 50, 46, 0.12);
   font-size: 0.85rem;
   line-height: 1.6;
   letter-spacing: 0.02em;
@@ -1089,7 +1089,7 @@ html[lang="en"] .profile-bio p:first-child {
 }
 
 .mu-list li:first-child .mu-row {
-  border-top: 1px solid rgba(43, 47, 51, 0.12);
+  border-top: 1px solid rgba(42, 50, 46, 0.12);
 }
 
 .mu-row:hover,
@@ -1140,7 +1140,7 @@ html[lang="en"] .mu-section-text {
 
 .mu-date {
   flex: 0 0 120px;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .mu-title {
@@ -1150,7 +1150,7 @@ html[lang="en"] .mu-section-text {
 .mu-note {
   flex: 0 0 90px;
   text-align: right;
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .mu-header-row .mu-note {
@@ -1202,7 +1202,7 @@ html[lang="en"] .mu-section-text {
 
 .lang-switch a,
 .lang-switch span {
-  color: #2b2f33;
+  color: #2a322e;
 }
 
 .hero ~ .lang-switch,
@@ -1245,7 +1245,7 @@ body:has(.hero) .lang-switch span {
   body:has(.hero) .lang-switch,
   body:has(.hero) .lang-switch a,
   body:has(.hero) .lang-switch span {
-    color: #2b2f33;
+    color: #2a322e;
     text-shadow: none;
   }
 }
@@ -1260,7 +1260,7 @@ body:has(.hero) .lang-switch span {
   text-align: right;
   font-size: 0.65rem;
   letter-spacing: 0.03em;
-  color: #2b2f33;
+  color: #2a322e;
   opacity: 0.4;
 }
 
@@ -1437,7 +1437,7 @@ body:has(.hero) .copyright {
 .cwd-credits {
   margin-bottom: 32px;
   padding-bottom: 32px;
-  border-bottom: 1px solid rgba(43, 47, 51, 0.15);
+  border-bottom: 1px solid rgba(42, 50, 46, 0.15);
 }
 
 .cwd-credits p {
