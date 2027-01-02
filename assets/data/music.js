@@ -215,9 +215,9 @@ window.WORKS_DATA['music'] = {
             "id": "hana-wa-saku-cover",
             "listDate": "2025.3.11",
             "listTitle": "花は咲く／花は咲くプロジェクト",
-            "pageTitle": "花は咲く／花は咲くプロジェクト",
+            "pageTitle": "花は咲く／花は咲くプロジェクト（cover）",
             "date": "2025.3.11",
-            "title": "花は咲く／花は咲くプロジェクト",
+            "title": "花は咲く／花は咲くプロジェクト（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -381,9 +381,9 @@ window.WORKS_DATA['music'] = {
             "id": "menou-cover",
             "listDate": "2024.8.15",
             "listTitle": "めのう／NUUAMM",
-            "pageTitle": "めのう／NUUAMM",
+            "pageTitle": "めのう／NUUAMM（cover）",
             "date": "2024.8.15",
-            "title": "めのう／NUUAMM",
+            "title": "めのう／NUUAMM（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -574,9 +574,9 @@ window.WORKS_DATA['music'] = {
             "id": "kiyoshi-kono-yoru-cover",
             "listDate": "2023.12.25",
             "listTitle": "きよしこの夜",
-            "pageTitle": "きよしこの夜(cover)",
+            "pageTitle": "きよしこの夜（cover）",
             "date": "2023.12.25",
-            "title": "きよしこの夜",
+            "title": "きよしこの夜（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -640,9 +640,9 @@ window.WORKS_DATA['music'] = {
             "id": "swimmy-cover",
             "listDate": "2023.8.15",
             "listTitle": "スイミー／mekakushe",
-            "pageTitle": "スイミー／mekakushe",
+            "pageTitle": "スイミー／mekakushe（cover）",
             "date": "2023.8.15",
-            "title": "スイミー／mekakushe",
+            "title": "スイミー／mekakushe（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -754,9 +754,9 @@ window.WORKS_DATA['music'] = {
             "id": "rain-cover",
             "listDate": "2023.7.2",
             "listTitle": "Rain／大江千里",
-            "pageTitle": "Rain／大江千里",
+            "pageTitle": "Rain／大江千里（cover）",
             "date": "2023.7.2",
-            "title": "Rain／大江千里",
+            "title": "Rain／大江千里（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -829,9 +829,9 @@ window.WORKS_DATA['music'] = {
             "id": "happy-xmas-cover",
             "listDate": "2021.12.25",
             "listTitle": "Happy Xmas（War is Over）／John Lennon",
-            "pageTitle": "Happy Xmas（War is Over）／John Lennon",
+            "pageTitle": "Happy Xmas（War is Over）／John Lennon（cover）",
             "date": "2021.12.25",
-            "title": "Happy Xmas（War is Over）／John Lennon",
+            "title": "Happy Xmas（War is Over）／John Lennon（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -856,9 +856,9 @@ window.WORKS_DATA['music'] = {
             "id": "kanashikute-yarikirenai-cover",
             "listDate": "2021.5.15",
             "listTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ",
-            "pageTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ",
+            "pageTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ（cover）",
             "date": "2021.5.15",
-            "title": "悲しくてやりきれない／ザ・フォーク・クルセダーズ",
+            "title": "悲しくてやりきれない／ザ・フォーク・クルセダーズ（cover）",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1169,9 +1169,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2025.3.11",
             "listTitle": "Hana wa Saku／Hana wa Saku Project",
             "listNote": "cover",
-            "pageTitle": "Hana wa Saku／Hana wa Saku Project",
+            "pageTitle": "Hana wa Saku／Hana wa Saku Project (cover)",
             "date": "2025.3.11",
-            "title": "Hana wa Saku／Hana wa Saku Project",
+            "title": "Hana wa Saku／Hana wa Saku Project (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1252,9 +1252,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2024.8.15",
             "listTitle": "Menou／NUUAMM",
             "listNote": "cover",
-            "pageTitle": "Menou／NUUAMM",
+            "pageTitle": "Menou／NUUAMM (cover)",
             "date": "2024.8.15",
-            "title": "Menou／NUUAMM",
+            "title": "Menou／NUUAMM (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1354,7 +1354,7 @@ window.WORKS_DATA['music'] = {
             "listNote": "cover",
             "pageTitle": "Silent Night (cover)",
             "date": "2023.12.25",
-            "title": "Silent Night",
+            "title": "Silent Night (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1399,9 +1399,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2023.8.15",
             "listTitle": "Swimmy／Mekakushe",
             "listNote": "cover",
-            "pageTitle": "Swimmy／Mekakushe",
+            "pageTitle": "Swimmy／Mekakushe (cover)",
             "date": "2023.8.15",
-            "title": "Swimmy／Mekakushe",
+            "title": "Swimmy／Mekakushe (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1457,9 +1457,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2023.7.2",
             "listTitle": "Rain／OE Senri",
             "listNote": "cover",
-            "pageTitle": "Rain／OE Senri",
+            "pageTitle": "Rain／OE Senri (cover)",
             "date": "2023.7.2",
-            "title": "Rain／OE Senri",
+            "title": "Rain／OE Senri (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1505,9 +1505,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2021.12.25",
             "listTitle": "Happy Xmas（War is Over）／John Lennon",
             "listNote": "cover",
-            "pageTitle": "Happy Xmas（War is Over）／John Lennon",
+            "pageTitle": "Happy Xmas（War is Over）／John Lennon (cover)",
             "date": "2021.12.25",
-            "title": "Happy Xmas（War is Over）／John Lennon",
+            "title": "Happy Xmas（War is Over）／John Lennon (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
@@ -1527,9 +1527,9 @@ window.WORKS_DATA['music'] = {
             "listDate": "2021.5.15",
             "listTitle": "I Can't Bear How Sad It Is／The Folk Crusaders",
             "listNote": "cover",
-            "pageTitle": "I Can't Bear How Sad It Is／The Folk Crusaders",
+            "pageTitle": "I Can't Bear How Sad It Is／The Folk Crusaders (cover)",
             "date": "2021.5.15",
-            "title": "I Can't Bear How Sad It Is／The Folk Crusaders",
+            "title": "I Can't Bear How Sad It Is／The Folk Crusaders (cover)",
             "sub": null,
             "bodyHtml": `
               <div class="cwd-video-wrap">
