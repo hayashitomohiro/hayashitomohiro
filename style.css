@@ -1760,14 +1760,15 @@ body.home,
   }
 }
 
-/* スマホのこんにちはページ：写真と文章の幅をしぼって，左右の余白を広くとる */
+/* スマホのこんにちはページ：写真の右端を「JP」の左端（画面の右端から68px）にそろえ，
+   左も同じ余白にして中央に置く */
 @media (max-width: 640px) {
   .profile-main {
-    padding-left: 44px;
-    padding-right: 44px;
+    padding-left: 68px;
+    padding-right: 68px;
   }
 
   .profile-content {
-    max-width: 280px;
+    max-width: none;
   }
 }
