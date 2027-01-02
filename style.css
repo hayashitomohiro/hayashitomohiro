@@ -77,8 +77,19 @@ li {
   line-height: 1.2;
 }
 
+/* 日本語だけ少し太めの書体を使うための設定（名前・見出し用）
+   Mac：ヒラギノ角ゴ W5，Windows：游ゴシック Medium。英字は Inter のまま。
+   （Macの游ゴシックは標準でも Medium 相当で表示されるため，Macではヒラギノを使う） */
+@font-face {
+  font-family: "JP Medium";
+  src: local("HiraginoSans-W5"), local("Hiragino Sans W5"), local("ヒラギノ角ゴシック W5"),
+       local("YuGothic-Medium"), local("Yu Gothic Medium");
+  unicode-range: U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FF00-FFEF;
+}
+
 .site-name {
   display: inline-block;
+  font-family: "Inter", "JP Medium", "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "ヒラギノ角ゴシック", "メイリオ", Meiryo, sans-serif;
   font-size: var(--name-size);
   font-weight: 400;
   letter-spacing: 0.03em;
@@ -321,10 +332,11 @@ li {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin-bottom: 22px;
-  font-weight: 600;
-  font-size: 1rem;
-  letter-spacing: 0.03em;
+  margin-bottom: 18px;
+  font-family: "Inter", "JP Medium", "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "メイリオ", Meiryo, sans-serif;
+  font-weight: 500;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
 }
 
 .profile-bio p {
@@ -356,8 +368,9 @@ html[lang="en"] .profile-bio p:first-child {
 
 .profile-unit-title {
   margin: 0 0 6px;
+  font-family: "Inter", "JP Medium", "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "メイリオ", Meiryo, sans-serif;
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.7;
   letter-spacing: 0.04em;
 }

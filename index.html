@@ -68,12 +68,23 @@
   fitHeight();
   window.addEventListener("resize", fitHeight);
 
-  // PCでは，写真の右端を「JP」の文字の左端にそろえる
+  // PCでは，メニューの右端から「JP」の左端までの間の真ん中に写真を置く（左右の余白が同じになる）
   var photo = document.querySelector(".home-photo");
   var jp = document.querySelector(".lang-switch").firstElementChild;
+  var navLinks = document.querySelectorAll(".main-nav a");
   var pc = window.matchMedia("(min-width: 1025px)");
   function alignPhoto() {
-    photo.style.right = pc.matches ? (document.documentElement.clientWidth - jp.getBoundingClientRect().left) + "px" : "";
+    if (!pc.matches) { photo.style.right = ""; return; }
+    var navRight = 0;
+    var range = document.createRange();
+    for (var i = 0; i < navLinks.length; i++) {
+      range.selectNodeContents(navLinks[i]); // リンクの枠ではなく，文字の幅で測る
+      navRight = Math.max(navRight, range.getBoundingClientRect().right);
+    }
+    var areaR = jp.getBoundingClientRect().left;
+    var w = photo.getBoundingClientRect().width;
+    var right = document.documentElement.clientWidth - (areaR - (areaR - navRight - w) / 2);
+    photo.style.right = Math.max(right, document.documentElement.clientWidth - areaR) + "px";
   }
   alignPhoto();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignPhoto);
