@@ -52,7 +52,7 @@
           </svg>
         </a>
       </div>
-      <div class="copyright">© 2025–2027 HAYASHI Tomohiro.</div>
+      <div class="copyright">© 2021–2027 HAYASHI Tomohiro.</div>
     </footer>
   </div>
 
@@ -68,7 +68,9 @@
   fitHeight();
   window.addEventListener("resize", fitHeight);
 
-  // PCでは，メニューの右端から「JP」の左端までの間の真ん中に写真を置く（左右の余白が同じになる）
+  // PCでは，メニューの右端から「JP」の左端までの間に写真を置く。
+  // 左右の余白を 3:2 にして，真ん中よりほんの少し右に寄せる
+  var GAP_RIGHT = 2 / 5; // 余白全体のうち右側の割合（0.5 でちょうど真ん中）
   var photo = document.querySelector(".home-photo");
   var jp = document.querySelector(".lang-switch").firstElementChild;
   var navLinks = document.querySelectorAll(".main-nav a");
@@ -83,7 +85,7 @@
     }
     var areaR = jp.getBoundingClientRect().left;
     var w = photo.getBoundingClientRect().width;
-    var right = document.documentElement.clientWidth - (areaR - (areaR - navRight - w) / 2);
+    var right = document.documentElement.clientWidth - (areaR - (areaR - navRight - w) * GAP_RIGHT);
     photo.style.right = Math.max(right, document.documentElement.clientWidth - areaR) + "px";
   }
   alignPhoto();
