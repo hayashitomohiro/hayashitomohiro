@@ -214,7 +214,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "hana-wa-saku-cover",
             "listDate": "2025.3.11",
-            "listTitle": "花は咲く／花は咲くプロジェクト",
+            "listTitle": "花は咲く／花は咲くプロジェクト（cover）",
             "pageTitle": "花は咲く／花は咲くプロジェクト（cover）",
             "date": "2025.3.11",
             "title": "花は咲く／花は咲くプロジェクト（cover）",
@@ -545,7 +545,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "kiyoshi-kono-yoru-cover",
             "listDate": "2023.12.25",
-            "listTitle": "きよしこの夜",
+            "listTitle": "きよしこの夜（cover）",
             "pageTitle": "きよしこの夜（cover）",
             "date": "2023.12.25",
             "title": "きよしこの夜（cover）",
@@ -611,7 +611,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "swimmy-cover",
             "listDate": "2023.8.15",
-            "listTitle": "スイミー／mekakushe",
+            "listTitle": "スイミー／mekakushe（cover）",
             "pageTitle": "スイミー／mekakushe（cover）",
             "date": "2023.8.15",
             "title": "スイミー／mekakushe（cover）",
@@ -725,7 +725,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "rain-cover",
             "listDate": "2023.7.2",
-            "listTitle": "Rain／大江千里",
+            "listTitle": "Rain／大江千里（cover）",
             "pageTitle": "Rain／大江千里（cover）",
             "date": "2023.7.2",
             "title": "Rain／大江千里（cover）",
@@ -800,7 +800,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "happy-xmas-cover",
             "listDate": "2021.12.25",
-            "listTitle": "Happy Xmas（War is Over）／John Lennon",
+            "listTitle": "Happy Xmas（War is Over）／John Lennon（cover）",
             "pageTitle": "Happy Xmas（War is Over）／John Lennon（cover）",
             "date": "2021.12.25",
             "title": "Happy Xmas（War is Over）／John Lennon（cover）",
@@ -827,7 +827,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "kanashikute-yarikirenai-cover",
             "listDate": "2021.5.15",
-            "listTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ",
+            "listTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ（cover）",
             "pageTitle": "悲しくてやりきれない／ザ・フォーク・クルセダーズ（cover）",
             "date": "2021.5.15",
             "title": "悲しくてやりきれない／ザ・フォーク・クルセダーズ（cover）",
@@ -1139,7 +1139,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "hana-wa-saku-cover",
             "listDate": "2025.3.11",
-            "listTitle": "Hana wa Saku／Hana wa Saku Project",
+            "listTitle": "Hana wa Saku／Hana wa Saku Project (cover)",
             "listNote": "cover",
             "pageTitle": "Hana wa Saku／Hana wa Saku Project (cover)",
             "date": "2025.3.11",
@@ -1299,7 +1299,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "kiyoshi-kono-yoru-cover",
             "listDate": "2023.12.25",
-            "listTitle": "Silent Night",
+            "listTitle": "Silent Night (cover)",
             "listNote": "cover",
             "pageTitle": "Silent Night (cover)",
             "date": "2023.12.25",
@@ -1346,7 +1346,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "swimmy-cover",
             "listDate": "2023.8.15",
-            "listTitle": "Swimmy／Mekakushe",
+            "listTitle": "Swimmy／Mekakushe (cover)",
             "listNote": "cover",
             "pageTitle": "Swimmy／Mekakushe (cover)",
             "date": "2023.8.15",
@@ -1404,7 +1404,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "rain-cover",
             "listDate": "2023.7.2",
-            "listTitle": "Rain／OE Senri",
+            "listTitle": "Rain／OE Senri (cover)",
             "listNote": "cover",
             "pageTitle": "Rain／OE Senri (cover)",
             "date": "2023.7.2",
@@ -1452,7 +1452,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "happy-xmas-cover",
             "listDate": "2021.12.25",
-            "listTitle": "Happy Xmas（War is Over）／John Lennon",
+            "listTitle": "Happy Xmas（War is Over）／John Lennon (cover)",
             "listNote": "cover",
             "pageTitle": "Happy Xmas（War is Over）／John Lennon (cover)",
             "date": "2021.12.25",
@@ -1474,7 +1474,7 @@ window.WORKS_DATA['music'] = {
           {
             "id": "kanashikute-yarikirenai-cover",
             "listDate": "2021.5.15",
-            "listTitle": "I Can't Bear How Sad It Is／The Folk Crusaders",
+            "listTitle": "I Can't Bear How Sad It Is／The Folk Crusaders (cover)",
             "listNote": "cover",
             "pageTitle": "I Can't Bear How Sad It Is／The Folk Crusaders (cover)",
             "date": "2021.5.15",
