@@ -21,7 +21,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第４回「ozm_sis vol.4」で，写真撮影を担当しました。今回はアーカイブ班長として，カメラマンのオペレーションやフォトアーカイブの広報も務めました。アーカイブは各種SNSでご覧いただけます。
+                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第４回「ozm_sis vol.4」で，写真撮影を担当しました。今回はアーカイブ班長として，カメラマンのオペレーションやフォトアーカイブの広報も務めました。アーカイブは各種SNSにてご覧いただけます。
                     </p>
                     <p>
                       ozm_sis<br/>
@@ -52,7 +52,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      九州大学大橋キャンパス芸術工学図書館 映像音響ラウンジで開催された，宮口哲哉さんの個展「Transducting voice across species」の写真を撮影しました。
+                      九州大学大橋キャンパス芸術工学図書館 映像音響ラウンジにて開催された，宮口哲哉さんの個展「Transducting voice across species」の写真を撮影しました。
                     </p>
                     <p>
                       以下，展示のステートメントです。
@@ -94,7 +94,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      福岡県福岡市の銀天町商店街で開催された「雑餉隈蚤の市」に出店された，がっつり書店さんの写真撮影と録音を担当しました。がっつり書店さんの撮影は今回で３回目となりますが，いつもの古本市とは打って変わって，家具や食べ物，DIYグッズなど，本以外のさまざまな商品が並び，お客さんのテイストもいつもと少し違うのが印象的でした。また，今回はがっつり書店さんの要望で，蚤の市のフィールド・レコーディングも行いました。
+                      福岡県福岡市の銀天町商店街にて開催された「雑餉隈蚤の市」に出店された，がっつり書店さんの写真撮影と録音を担当しました。がっつり書店さんの撮影は今回で３回目となりますが，いつもの古本市とは打って変わって，家具や食べ物，DIYグッズなど，本以外のさまざまな商品が並び，お客さんのテイストもいつもと少し違うのが印象的でした。また，今回はがっつり書店さんの要望で，蚤の市のフィールド・レコーディングも行いました。
                     </p>
                     <p>
                       <a href="https://www.instagram.com/kossoribook/" rel="noopener noreferrer" target="_blank">
@@ -130,7 +130,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      朝比奈御空さん，生田ねおさんのカバー動画のミュージックビデオを制作いたしました。ミュージックビデオの撮影地で同時にお二人のアーティスト写真も撮影させていただきました。
+                      朝比奈御空さん，生田ねおさんのカバー動画のミュージックビデオを制作しました。ミュージックビデオの撮影地で同時にお二人のアーティスト写真も撮影させていただきました。
                     </p>
                     
                     <p>
@@ -196,7 +196,7 @@ window.WORKS_DATA["client-works"] = {
                     </p>
           
                     <p>
-                      月桃は，司書さんのいる小さな図書室です。そんな月桃を中心に，それぞれの人がそれぞれの視点から周辺の街を描き出すZINE『月星人 Vol.1』に寄稿いたしました。
+                      月桃は，司書さんのいる小さな図書室です。そんな月桃を中心に，それぞれの人がそれぞれの視点から周辺の街を描き出すZINE『月星人 Vol.1』に寄稿しました。
                     </p>
                     <p>
                       私は「街の音」をテーマに，月桃の前の通りを撮影した写真と，そこで行ったフィールド・レコーディングによってページを構成しました。少人数での制作でありながら，アートディレクターとデザイナーも携わっており，非常にクオリティの高い一冊に仕上がっています。ぜひ多くの方に手に取っていただきたいZINEです。
@@ -241,7 +241,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      福岡県福岡市東区の筥崎宮で開催された古本市「箱○道」に出店された，がっつり書店さんの写真撮影を担当しました。昨年に続き，２回目の撮影です。がっつり書店さんは，昨年の「こっそり書店」から屋号を改められたそうです。昨年はあいにくの雨でしたが，今年は快晴に恵まれ，日差しの強い暑い一日となりました。
+                      福岡県福岡市東区の筥崎宮にて開催された古本市「箱○道」に出店された，がっつり書店さんの写真撮影を担当しました。昨年に続き，２回目の撮影です。がっつり書店さんは，昨年の「こっそり書店」から屋号を改められたそうです。昨年はあいにくの雨でしたが，今年は快晴に恵まれ，日差しの強い暑い一日となりました。
                     </p>
                     <p>
                       <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
@@ -415,7 +415,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第３回「ozm_sis vol.3」で，写真撮影を担当しました。アーカイブは各種SNSやウェブサイトでご覧いただけます。
+                      九州大学芸術工学部の学生を中心としたオーディオ・ヴィジュアルイベントおよびコミュニティ「ozm_sis」の第３回「ozm_sis vol.3」で，写真撮影を担当しました。アーカイブは各種SNSやウェブサイトにてご覧いただけます。
                     </p>
                     <p>
                       ozm_sis<br/>
@@ -519,7 +519,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      詩人であり，朗読家でもある和佳さんの詩集『違和感しかない世界で』の写真を担当いたしました。デザイナーのモトムラさんを含む3人で話し合いを重ねながら制作を進め，これまで日々撮りためてきた写真から，本書のために新たに撮り下ろしたものまで，和佳さんの紡ぐ言葉に合わせて選んだ計24点の写真が収録されています。
+                      詩人であり，朗読家でもある和佳さんの詩集『違和感しかない世界で』の写真を担当しました。デザイナーのモトムラさんを含む３人で話し合いを重ねながら制作を進め，これまで日々撮りためてきた写真から，本書のために新たに撮り下ろしたものまで，和佳さんの紡ぐ言葉に合わせて選んだ計24点の写真が収録されています。
                     </p>
                     
                     <p>
@@ -560,7 +560,7 @@ window.WORKS_DATA["client-works"] = {
                       </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      福岡県福岡市東区の筥崎宮で開催された古本市「箱○道」に出店された，こっそり書店さんの写真撮影を担当しました。あいにくの冷たい雨の日でしたが，皆さんが雨から本を守りながら，熱心に古本と向き合っている姿が印象的でした。
+                      福岡県福岡市東区の筥崎宮にて開催された古本市「箱○道」に出店された，こっそり書店さんの写真撮影を担当しました。あいにくの冷たい雨の日でしたが，皆さんが雨から本を守りながら，熱心に古本と向き合っている姿が印象的でした。
                     </p>
                     <p>
                       <a href="https://www.hakomarudo.com/" rel="noopener noreferrer" target="_blank">
@@ -596,7 +596,7 @@ window.WORKS_DATA["client-works"] = {
                   </div>
           <div class="cwd-description cwd-description--justify">
                     <p>
-                      福岡県福岡市東区のテントセンブックスで行われた，シンガーソングライター春夏さんのミニライブで，写真撮影を担当しました。
+                      福岡県福岡市東区のテントセンブックスにて行われた，シンガーソングライター春夏さんのミニライブで，写真撮影を担当しました。
                     </p>
                     <p>
                       <a href="https://www.instagram.com/haruka_yakiniku/" rel="noopener noreferrer" target="_blank">
@@ -1113,8 +1113,8 @@ window.WORKS_DATA["client-works"] = {
         "id": "iwakanshikanai-sekai",
         "listDate": "2025.9.23",
         "listTitle": "Photography for the poetry collection <cite>違和感しかない世界で</cite>",
-        "listSub": "Poetry &amp; Recitation Waka",
-        "pageTitle": "Photography for the poetry collection 'In a World of Nothing but Discomfort'",
+        "listSub": "Poem &amp; Recitation Waka",
+        "pageTitle": "Photography for the poetry collection '違和感しかない世界で'",
         "date": "2025.9.23",
         "title": "Photography for the poetry collection <cite>違和感しかない世界で</cite>",
         "sub": "Poem &amp; Recitation Waka",

@@ -89,7 +89,7 @@ window.WORKS_DATA["exhibition"] = {
         "pageTitle": "グループ展「refractive mediums」",
         "date": "2025.6.23－6.26",
         "title": "グループ展「refractive mediums」",
-        "sub": "九州大学大橋キャンパス 多次元デザイン実験棟",
+        "sub": "九州大学大橋キャンパス 多次元デザイン実験棟 スタジオ6",
         "bodyHtml": `
           <div class="cwd-gallery">
                     <img alt="展示の様子" src="images/refractive_mediums.jpg"/>
@@ -215,7 +215,7 @@ window.WORKS_DATA["exhibition"] = {
         "pageTitle": "Group exhibition 'refractive mediums'",
         "date": "2025.6.23－6.26",
         "title": "Group exhibition \"refractive mediums\"",
-        "sub": "Multi Purpose Building, Kyushu University Ohashi Campus",
+        "sub": "Studio 6, Multi Purpose Building, Kyushu University Ohashi Campus",
         "bodyHtml": `
           <div class="cwd-gallery">
                     <img alt="view of the exhibition" src="images/refractive_mediums.jpg"/>
