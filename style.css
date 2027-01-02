@@ -556,8 +556,8 @@ html[lang="en"] .profile-bio p:first-child {
   gap: 40px;
   padding-bottom: 10px;
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
   opacity: 0.5;
 }
 
@@ -776,8 +776,8 @@ html[lang="en"] .profile-bio p:first-child {
   gap: 40px;
   padding-bottom: 10px;
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
   opacity: 0.5;
 }
 
@@ -886,8 +886,8 @@ html[lang="en"] .profile-bio p:first-child {
   gap: 40px;
   padding-bottom: 10px;
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
   opacity: 0.5;
 }
 
@@ -1059,8 +1059,8 @@ html[lang="en"] .profile-bio p:first-child {
   gap: 40px;
   padding-bottom: 10px;
   font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
   opacity: 0.5;
 }
 
