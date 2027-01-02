@@ -335,7 +335,7 @@ li {
   margin-bottom: 18px;
   font-family: "Inter", "JP Medium", "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "メイリオ", Meiryo, sans-serif;
   font-weight: 500;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   letter-spacing: 0.04em;
 }
 
@@ -369,7 +369,7 @@ html[lang="en"] .profile-bio p:first-child {
 .profile-unit-title {
   margin: 0 0 6px;
   font-family: "Inter", "JP Medium", "游ゴシック体", "Yu Gothic", YuGothic, "Hiragino Sans", "メイリオ", Meiryo, sans-serif;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 500;
   line-height: 1.7;
   letter-spacing: 0.04em;

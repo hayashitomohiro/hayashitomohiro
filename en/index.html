@@ -52,7 +52,7 @@
           </svg>
         </a>
       </div>
-      <div class="copyright">© 2027 HAYASHI Tomohiro.</div>
+      <div class="copyright">© 2025–2027 HAYASHI Tomohiro.</div>
     </footer>
   </div>
 
@@ -89,6 +89,7 @@
   alignPhoto();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignPhoto);
   window.addEventListener("resize", alignPhoto);
+  window.addEventListener("load", alignPhoto);
 
   var img = document.getElementById("home-photo-img");
   var list = [];
