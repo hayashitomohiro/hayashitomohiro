@@ -397,7 +397,7 @@ html[lang="en"] .profile-bio p:first-child {
   margin: 0;
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .page-layout {
     display: flex;
     flex-direction: column;
@@ -428,7 +428,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 132px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .cv-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -542,7 +542,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .cw-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -678,7 +678,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .cwd-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -769,7 +769,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .ex-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -879,7 +879,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .pf-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -989,7 +989,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .ct-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -1052,7 +1052,7 @@ html[lang="en"] .profile-bio p:first-child {
   padding: 124px 56px 100px var(--content-pad);
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1024px) {
   .mu-main {
     justify-content: flex-start;
     padding: 40px 24px 56px var(--side-pad);
@@ -1267,7 +1267,7 @@ body:has(.hero) .lang-switch span {
 .copyright {
   position: static;
   margin-top: auto;
-  padding: 24px 20px 16px;
+  padding: 24px 32px 16px;
   text-align: right;
   font-size: 9.5px;
   letter-spacing: 0.03em;
@@ -1540,17 +1540,109 @@ html[lang="en"] .cwd-description--justify p {
 }
 
 /* ============================================
+   メニューと写真の共通レイアウト
+   PC（1025px〜）      ：メニューは縦。上端を画面の中ほど（ホームの写真の上端）にそろえる
+   タブレット（〜1024px）：メニューは名前の下に横並び
+   スマホ（〜640px）    ：メニューは横一列
+============================================ */
+body {
+  --photo-w: min(680px, 50vw);
+  --nav-top: max(calc(50vh - var(--photo-w) / 3 - 3px), 140px);
+}
+
+@media (min-width: 1025px) {
+  .main-nav {
+    position: absolute;
+    left: 0;
+    top: var(--nav-top);
+    margin-top: 0;
+  }
+
+  /* 本文の書き出しもメニューの高さにそろえる */
+  .profile-main,
+  .cv-main,
+  .cw-main,
+  .cwd-main,
+  .ex-main,
+  .pf-main,
+  .ct-main,
+  .mu-main {
+    padding-top: calc(var(--nav-top) + 3px);
+  }
+}
+
+@media (max-width: 1024px) {
+  .main-nav {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 30px;
+    margin-top: 20px;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .greeting,
+  .nav-list a {
+    font-size: 13px;
+  }
+
+  /* 横並びのときは，帯を左右に均等にはみ出させて文字の位置を動かさない */
+  .greeting.is-current,
+  .nav-list a.is-current {
+    margin: -0.12em -0.42em;
+    align-self: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    --side-pad: 24px;
+  }
+
+  .lang-switch {
+    right: 24px;
+  }
+
+  .copyright {
+    padding-right: 24px;
+  }
+
+  /* ６項目を画面幅いっぱいに一列で並べる */
+  .main-nav {
+    justify-content: space-between;
+    gap: 0;
+    margin-top: 24px;
+    padding-right: 24px;
+  }
+
+  .nav-list {
+    display: contents;
+  }
+
+  .greeting,
+  .nav-list a {
+    font-size: clamp(9.5px, 2.85vw, 11px);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+}
+
+/* ============================================
    Home（トップページ）
-   PC：メニューは縦，写真は右寄せ（上端をメニューにそろえる）
-   タブレット：メニューは横，写真は中央
-   スマホ：メニューは横一列，写真は名前の下
    写真は3:2に切り抜いて，1.5秒ごとにパッと切り替わる
 ============================================ */
+body.home,
+.home-page {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
 .home-page {
   position: relative;
   flex: 1;
-  min-height: 100vh;
-  min-height: 100svh;
 }
 
 .home-photo {
@@ -1566,29 +1658,35 @@ html[lang="en"] .cwd-description--justify p {
   object-fit: cover;
 }
 
-/* 左下のアイコンと右下のコピーライト：アイコンの下端を文字のベースラインにそろえる */
+/* 左下のアイコンと右下のコピーライトを同じ１行に並べ，
+   アイコンの下端と文字の下端（ベースライン）をそろえる */
 .home-foot {
   position: absolute;
   left: var(--side-pad);
   right: 32px;
   bottom: 48px;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
+  line-height: 1;
+  text-align: justify;
+  text-align-last: justify;
 }
 
 .home-social {
-  display: flex;
-  align-items: baseline;
-  gap: 26px;
+  display: inline-block;
+  font-size: 0;
+  text-align-last: auto;
+  white-space: nowrap;
 }
 
 .home-social .social-link {
-  line-height: 1;
+  display: inline;
+  margin-right: 26px;
+}
+
+.home-social .social-link:last-child {
+  margin-right: 0;
 }
 
 .home-icon {
-  display: inline-block;
   vertical-align: baseline;
 }
 
@@ -1598,53 +1696,24 @@ html[lang="en"] .cwd-description--justify p {
 }
 
 .home .copyright {
+  display: inline-block;
   position: static;
   margin: 0;
   padding: 0;
   line-height: 1;
 }
 
-/* ---- PC ---- */
+/* ---- PC：写真は右寄せ，上端をメニューの上端にそろえる ---- */
 @media (min-width: 1025px) {
-  .home {
-    --photo-w: min(560px, 44vw);
-  }
-
   .home-photo {
     right: 32px;
-    top: 50%;
+    top: calc(var(--nav-top) + 3px);
     width: var(--photo-w);
-    transform: translateY(-50%);
-  }
-
-  /* メニューの上端（「こんにちは」の文字の上）を写真の上端にそろえる */
-  .home .main-nav {
-    position: absolute;
-    left: 0;
-    top: max(calc(50% - var(--photo-w) / 3 - 3px), 140px);
-    margin-top: 0;
   }
 }
 
-/* ---- タブレット ---- */
+/* ---- タブレット・スマホ：写真は画面の中央 ---- */
 @media (max-width: 1024px) {
-  .home .main-nav {
-    flex-direction: row;
-    align-items: baseline;
-    gap: 30px;
-    margin-top: 20px;
-  }
-
-  .home .nav-list {
-    flex-direction: row;
-    gap: 30px;
-  }
-
-  .home .greeting,
-  .home .nav-list a {
-    font-size: 13px;
-  }
-
   .home-photo {
     left: 50%;
     top: 50%;
@@ -1657,44 +1726,13 @@ html[lang="en"] .cwd-description--justify p {
   }
 }
 
-/* ---- スマホ ---- */
 @media (max-width: 640px) {
-  body.home {
-    --side-pad: 24px;
-  }
-
-  body.home .lang-switch {
-    right: 24px;
-  }
-
-  /* ６項目を画面幅いっぱいに一列で並べる */
-  .home .main-nav {
-    justify-content: space-between;
-    gap: 0;
-    margin-top: 24px;
-    padding-right: 24px;
-  }
-
-  .home .nav-list {
-    display: contents;
-  }
-
-  .home .greeting,
-  .home .nav-list a {
-    font-size: clamp(9.5px, 2.85vw, 11px);
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-  }
-
   .home-photo {
-    position: static;
-    transform: none;
     width: min(300px, calc(100vw - var(--side-pad) * 2));
-    margin: 48px 0 0 var(--side-pad);
   }
 
   .home-foot {
     right: 24px;
-    bottom: 36px;
+    bottom: calc(36px + env(safe-area-inset-bottom, 0px));
   }
 }

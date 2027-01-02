@@ -58,6 +58,16 @@
 
 <script>
 (function () {
+  // アプリ内ブラウザなどで上下にバーが出ても，実際に見えている高さに合わせる（左下のアイコンが隠れないように）
+  var page = document.querySelector(".home-page");
+  function fitHeight() {
+    var h = window.innerHeight + "px";
+    document.body.style.minHeight = h;
+    page.style.minHeight = h;
+  }
+  fitHeight();
+  window.addEventListener("resize", fitHeight);
+
   var img = document.getElementById("home-photo-img");
   var list = [];
   try { list = JSON.parse(img.getAttribute("data-photos") || "[]"); } catch (e) {}
