@@ -120,6 +120,7 @@ li {
 
 .greeting {
   display: inline-block;
+  align-self: flex-start; /* 横幅いっぱいに伸びないよう，文字の幅だけにする */
   margin-left: -1px;
   font-size: calc(var(--name-size) * 0.78);
   font-weight: 400;

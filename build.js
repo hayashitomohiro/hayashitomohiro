@@ -96,9 +96,11 @@ function injectHomePhotos(html) {
   const urls = files.map((f) => withVersion("/images/" + name + "/" + encodeURIComponent(f)));
   if (!urls.length) return html;
   const json = JSON.stringify(urls).replace(/"/g, "&quot;");
+  // 最初の写真はスクリプトがランダムに選んで読み込む（HTMLに固定の写真を書くと，一瞬それが見えてしまうため）。
+  // スクリプトが動かない環境向けに，<noscript> で１枚だけ表示する。
   return html
-    .replace(/(id="home-photo-img"[^>]*?)src="[^"]*"/, '$1src="' + urls[0] + '"')
-    .replace('data-photos="[]"', 'data-photos="' + json + '"');
+    .replace('data-photos="[]"', 'data-photos="' + json + '"')
+    .replace(/(<img id="home-photo-img"[^>]*>)/, '$1<noscript><img src="' + urls[0] + '" alt=""></noscript>');
 }
 
 // ---- 書き出し ----
