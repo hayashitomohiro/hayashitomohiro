@@ -86,13 +86,14 @@ function rowsHtml(lang, cat, works) {
     "</a></li>").join("\n");
 }
 
-// ---- ホームの写真（images/home/ の中身をすべて使う。フォルダが無ければ images/home.jpg だけ） ----
+// ---- ホームの写真（images/0_home/ の中身をすべて使う。images/home/ という名前でも可） ----
+const HOME_DIRS = ["0_home", "home"];
 function injectHomePhotos(html) {
-  const dir = path.join(ROOT, "images", "home");
-  const files = fs.existsSync(dir)
-    ? fs.readdirSync(dir).filter((f) => /\.(jpe?g|png|webp|gif)$/i.test(f)).sort()
+  const name = HOME_DIRS.find((d) => fs.existsSync(path.join(ROOT, "images", d)));
+  const files = name
+    ? fs.readdirSync(path.join(ROOT, "images", name)).filter((f) => /\.(jpe?g|png|webp|gif)$/i.test(f)).sort()
     : [];
-  const urls = files.map((f) => withVersion("/images/home/" + encodeURIComponent(f)));
+  const urls = files.map((f) => withVersion("/images/" + name + "/" + encodeURIComponent(f)));
   if (!urls.length) return html;
   const json = JSON.stringify(urls).replace(/"/g, "&quot;");
   return html
