@@ -349,6 +349,23 @@ html[lang="en"] .profile-bio p:first-child {
   margin-bottom: 0;
 }
 
+/* 茶飯事など，見出し付きの段落 */
+.profile-unit {
+  margin-top: 28px;
+}
+
+.profile-unit-title {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+}
+
+html[lang="en"] .profile-unit p {
+  text-indent: 0;
+}
+
 .plain-link {
   color: inherit;
   text-decoration: none;
