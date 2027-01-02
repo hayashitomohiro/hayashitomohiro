@@ -119,8 +119,40 @@ function markCurrentNav(rel, html) {
     }));
 }
 
+// ---- リンクを送ったときのサムネイル（OGP） ----
+// 共通の画像は images/thumbnail.jpg（無ければプロフィール写真）。作品ページはその作品の１枚目の写真。
+const SITE = "https://hayashitomohiro.com";
+const SITE_THUMB = fs.existsSync(path.join(ROOT, "images", "thumbnail.jpg")) ? "/images/thumbnail.jpg" : "/images/profile.jpg";
+function addOgp(rel, html) {
+  if (!html.includes("</head>") || html.includes('http-equiv="refresh"') || html.includes('property="og:')) return html;
+  const esc = (t) => t.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || "林朋紘｜HAYASHI Tomohiro";
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
+  const lang = (html.match(/<html lang="([a-z]+)"/) || [])[1] || "ja";
+  const url = SITE + "/" + rel.replace(/index\.html$/, "");
+  const isWork = html.includes('class="cwd-main"');
+  let img = withVersion(SITE_THUMB);
+  if (isWork) {
+    const m = html.slice(html.indexOf('class="cwd-main"')).match(/<img\b[^>]*\bsrc="([^"]+)"/);
+    if (m && /^\/?images\//.test(m[1].replace(/^(\.\.\/)+/, ""))) img = "/" + m[1].replace(/^(\.\.\/)+/, "").replace(/^\//, "");
+  }
+  if (!/^https?:/.test(img)) img = SITE + img;
+  const tags = [
+    `<meta property="og:type" content="${isWork ? "article" : "website"}">`,
+    `<meta property="og:site_name" content="林朋紘｜HAYASHI Tomohiro">`,
+    `<meta property="og:title" content="${title}">`,
+    desc && `<meta property="og:description" content="${desc}">`,
+    `<meta property="og:url" content="${esc(url)}">`,
+    `<meta property="og:image" content="${esc(img)}">`,
+    `<meta property="og:locale" content="${lang === "en" ? "en_US" : "ja_JP"}">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+  ].filter(Boolean).join("\n");
+  return html.replace("</head>", tags + "\n</head>");
+}
+
 function write(rel, html) {
   if (html.includes('<nav class="main-nav">')) html = markCurrentNav(rel, html);
+  html = addOgp(rel, html);
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
