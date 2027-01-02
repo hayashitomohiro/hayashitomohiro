@@ -155,6 +155,13 @@ function addOgp(rel, html) {
 function write(rel, html) {
   if (html.includes('<nav class="main-nav">')) html = markCurrentNav(rel, html);
   html = addOgp(rel, html);
+  // iPhone などが「2021–2027」のような数字を電話番号と判断してリンクにしないようにする
+  if (html.includes("</head>") && !html.includes('name="format-detection"')) {
+    const fd = '<meta name="format-detection" content="telephone=no">';
+    html = /<meta charset="[^"]*">/i.test(html)
+      ? html.replace(/(<meta charset="[^"]*">)/i, "$1\n" + fd)
+      : html.replace("<head>", "<head>\n" + fd);
+  }
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
