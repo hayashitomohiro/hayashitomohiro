@@ -1541,22 +1541,13 @@ html[lang="en"] .cwd-description--justify p {
 
 /* ============================================
    メニューと写真の共通レイアウト
-   PC（1025px〜）      ：メニューは縦。上端を画面の中ほど（ホームの写真の上端）にそろえる
+   PC（1025px〜）      ：メニューは縦（名前の下）
    タブレット（〜1024px）：メニューは名前の下に横並び
    スマホ（〜640px）    ：メニューは横一列
 ============================================ */
 body {
   --photo-w: min(680px, 50vw);
   --nav-top: max(calc(50vh - var(--photo-w) / 3 - 3px), 140px);
-}
-
-@media (min-width: 1025px) {
-  .main-nav {
-    position: absolute;
-    left: 0;
-    top: var(--nav-top);
-    margin-top: 0;
-  }
 }
 
 @media (max-width: 1024px) {

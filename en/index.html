@@ -68,24 +68,12 @@
   fitHeight();
   window.addEventListener("resize", fitHeight);
 
-  // PCでは，写真の上端を「こんにちは」の文字の上端に，右端を「JP」の文字の左端にそろえる。
-  // 文字の上端は書体によって違うので，実際に表示されている書体で測る。
+  // PCでは，写真の右端を「JP」の文字の左端にそろえる
   var photo = document.querySelector(".home-photo");
-  var greet = document.querySelector(".greeting");
   var jp = document.querySelector(".lang-switch").firstElementChild;
   var pc = window.matchMedia("(min-width: 1025px)");
-  var ctx = document.createElement("canvas").getContext("2d");
   function alignPhoto() {
-    if (!pc.matches) { photo.style.top = ""; photo.style.right = ""; return; }
-    var cs = getComputedStyle(greet);
-    ctx.font = cs.fontWeight + " " + cs.fontSize + " " + cs.fontFamily;
-    var m = ctx.measureText(greet.textContent.trim());
-    var lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2;
-    var asc = m.fontBoundingBoxAscent, desc = m.fontBoundingBoxDescent;
-    var inkTop = (asc && m.actualBoundingBoxAscent) ? (lh - asc - desc) / 2 + asc - m.actualBoundingBoxAscent : 3;
-    var pageTop = page.getBoundingClientRect().top;
-    photo.style.top = (greet.getBoundingClientRect().top - pageTop + inkTop) + "px";
-    photo.style.right = (document.documentElement.clientWidth - jp.getBoundingClientRect().left) + "px";
+    photo.style.right = pc.matches ? (document.documentElement.clientWidth - jp.getBoundingClientRect().left) + "px" : "";
   }
   alignPhoto();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignPhoto);
