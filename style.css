@@ -1772,3 +1772,37 @@ body.home,
     max-width: none;
   }
 }
+
+/* スマホ：余白を少しゆったりさせる */
+@media (max-width: 640px) {
+  /* こんにちはページ */
+  .profile-photo {
+    margin-bottom: 28px;
+  }
+
+  .profile-name-row {
+    margin-bottom: 24px;
+  }
+
+  .profile-bio p {
+    margin-bottom: 16px;
+  }
+
+  .profile-unit {
+    margin-top: 36px;
+  }
+
+  .profile-unit-title {
+    margin-bottom: 8px;
+  }
+
+  /* 一覧ページ（日付・見出し・場所やクライアントが縦に並ぶとき） */
+  .cw-row,
+  .ex-row,
+  .pf-row,
+  .mu-row {
+    gap: 8px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+}
