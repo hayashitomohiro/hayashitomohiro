@@ -69,8 +69,8 @@
   window.addEventListener("resize", fitHeight);
 
   // PCでは，メニューの右端から「JP」の左端までの間に写真を置く。
-  // 左右の余白を 2:1 にして，真ん中より少し右に寄せる
-  var GAP_RIGHT = 1 / 3; // 余白全体のうち右側の割合（0.5 でちょうど真ん中）
+  // 左右の余白を 3:1 にして，真ん中より右に寄せる
+  var GAP_RIGHT = 1 / 4; // 余白全体のうち右側の割合（0.5 でちょうど真ん中）
   var photo = document.querySelector(".home-photo");
   var jp = document.querySelector(".lang-switch").firstElementChild;
   var navLinks = document.querySelectorAll(".main-nav a");

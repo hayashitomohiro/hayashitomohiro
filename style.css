@@ -1594,6 +1594,17 @@ body {
     gap: 30px;
   }
 
+  /* 横並びのときは，ほかの項目と文字の下端（ベースライン）でそろえる */
+  .greeting {
+    align-self: auto;
+  }
+
+  /* タブレット・スマホではコピーライトを少し小さく */
+  .copyright,
+  .home .copyright {
+    font-size: 8.5px;
+  }
+
   .greeting,
   .nav-list a {
     font-size: 13px;
