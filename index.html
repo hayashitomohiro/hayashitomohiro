@@ -84,7 +84,9 @@
       navRight = Math.max(navRight, range.getBoundingClientRect().right);
     }
     var areaR = jp.getBoundingClientRect().left;
-    var w = photo.getBoundingClientRect().width;
+    // 右端の位置は，写真を大きくする前の幅（最大680px・画面幅の50%）を基準に決める。
+    // 大きくした分は左側に広がる。
+    var w = Math.min(680, document.documentElement.clientWidth * 0.5);
     var right = document.documentElement.clientWidth - (areaR - (areaR - navRight - w) * GAP_RIGHT);
     photo.style.right = Math.max(right, document.documentElement.clientWidth - areaR) + "px";
   }

@@ -1577,7 +1577,7 @@ html[lang="en"] .cwd-description--justify p {
    スマホ（〜640px）    ：メニューは横一列
 ============================================ */
 body {
-  --photo-w: min(680px, 50vw);
+  --photo-w: min(750px, 55vw);
   --nav-top: max(calc(50vh - var(--photo-w) / 3 - 3px), 140px);
 }
 
