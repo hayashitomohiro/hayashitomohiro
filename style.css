@@ -1676,7 +1676,8 @@ body.home,
 
 .home .copyright {
   display: inline-block;
-  position: static;
+  position: relative;
+  top: 3px;
   margin: 0;
   padding: 0;
   line-height: 1;
