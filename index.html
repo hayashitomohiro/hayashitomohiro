@@ -68,27 +68,12 @@
   fitHeight();
   window.addEventListener("resize", fitHeight);
 
-  // PCでは，メニューの右端から「JP」の左端までの間に写真を置く。
-  // 左右の余白を 2:1 にして，真ん中より少し右に寄せる
-  var GAP_RIGHT = 1 / 3; // 余白全体のうち右側の割合（0.5 でちょうど真ん中）
+  // PCでは，写真の右端を「JP」の文字の左端にそろえる（上下は画面の中央）
   var photo = document.querySelector(".home-photo");
   var jp = document.querySelector(".lang-switch").firstElementChild;
-  var navLinks = document.querySelectorAll(".main-nav a");
   var pc = window.matchMedia("(min-width: 1025px)");
   function alignPhoto() {
-    if (!pc.matches) { photo.style.right = ""; return; }
-    var navRight = 0;
-    var range = document.createRange();
-    for (var i = 0; i < navLinks.length; i++) {
-      range.selectNodeContents(navLinks[i]); // リンクの枠ではなく，文字の幅で測る
-      navRight = Math.max(navRight, range.getBoundingClientRect().right);
-    }
-    var areaR = jp.getBoundingClientRect().left;
-    // 右端の位置は，写真を大きくする前の幅（最大680px・画面幅の50%）を基準に決める。
-    // 大きくした分は左側に広がる。
-    var w = Math.min(680, document.documentElement.clientWidth * 0.5);
-    var right = document.documentElement.clientWidth - (areaR - (areaR - navRight - w) * GAP_RIGHT);
-    photo.style.right = Math.max(right, document.documentElement.clientWidth - areaR) + "px";
+    photo.style.right = pc.matches ? (document.documentElement.clientWidth - jp.getBoundingClientRect().left) + "px" : "";
   }
   alignPhoto();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(alignPhoto);
