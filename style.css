@@ -1707,8 +1707,9 @@ body.home,
 }
 
 @media (max-width: 640px) {
+  /* 写真の幅を横並びメニューの両端（こんにちは〜contact）にそろえる */
   .home-photo {
-    width: min(300px, calc(100vw - var(--side-pad) * 2));
+    width: calc(100% - var(--side-pad) * 2);
   }
 
   .home-foot {
